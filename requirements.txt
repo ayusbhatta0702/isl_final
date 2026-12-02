@@ -1,0 +1,14 @@
+# Install torch for your CUDA first, e.g.
+#   pip install torch==2.5.1 torchvision==0.20.1 --index-url https://download.pytorch.org/whl/cu121
+transformers>=4.49,<4.57
+peft>=0.14
+accelerate>=1.2
+bitsandbytes>=0.45
+ultralytics>=8.3.40
+lap>=0.5.12
+huggingface_hub
+opencv-python
+pillow
+numpy
+tqdm
+matplotlib
