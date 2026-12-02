@@ -1,0 +1,5 @@
+2026-12-02 01:45:38 | INFO | Loading teacher Qwen/Qwen2-VL-7B-Instruct (4bit) on NVIDIA GeForce RTX 4050 Laptop GPU (6.0 GB); embed_tokens + lm_head in CPU RAM
+2026-12-02 01:46:20 | INFO | Teacher: 8.29B params, hidden=3584, layers=28 -> distilling hidden_states[21], bf16 size 16.6 GB (loaded 8.0 GB)
+2026-12-02 03:27:10 | INFO | train: 695 new items (695 total) in 6049.9s
+2026-12-02 03:54:45 | INFO | test: 299 new items (299 total) in 1655.2s
+2026-12-02 03:55:01 | INFO | Teacher answers -> E:\VIT\VS_Code\ISL\outputs\teacher\teacher_answers.json ; features -> E:\VIT\VS_Code\ISL\outputs\teacher\features

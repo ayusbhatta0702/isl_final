@@ -1,0 +1,31 @@
+2026-12-02 03:55:21 | INFO | Teacher Qwen/Qwen2-VL-7B-Instruct (hidden 3584, layer 21); 695 train items
+2026-12-02 03:56:19 | INFO | Student Qwen/Qwen2-VL-2B-Instruct (4bit): distilling hidden_states[21] (1536) -> teacher hidden_states[21] (3584); LoRA trainable params 18.46M
+2026-12-02 03:56:28 | INFO | ep 1 step 1/261 loss 3.5499 | feat_mse 1.9935 img_mse 1.9584 kl 0.6406 ce 0.5137 | 9s | peak VRAM 3.51 GB
+2026-12-02 03:58:04 | INFO | ep 1 step 10/261 loss 1.8696 | feat_mse 0.9585 img_mse 1.2295 kl 0.4210 ce 0.1718 | 105s | peak VRAM 3.81 GB
+2026-12-02 04:00:00 | INFO | ep 1 step 20/261 loss 1.2867 | feat_mse 0.6376 img_mse 0.6662 kl 0.3229 ce 0.3091 | 221s | peak VRAM 3.88 GB
+2026-12-02 04:01:50 | INFO | ep 1 step 30/261 loss 0.5411 | feat_mse 0.2873 img_mse 0.2280 kl 0.1236 ce 0.1561 | 331s | peak VRAM 3.89 GB
+2026-12-02 04:03:17 | INFO | ep 1 step 40/261 loss 0.4122 | feat_mse 0.1818 img_mse 0.0772 kl 0.1681 ce 0.2154 | 419s | peak VRAM 3.91 GB
+2026-12-02 04:05:34 | INFO | ep 1 step 50/261 loss 0.4347 | feat_mse 0.1673 img_mse 0.0376 kl 0.1912 ce 0.3060 | 555s | peak VRAM 3.91 GB
+2026-12-02 04:06:45 | INFO | ep 1 step 60/261 loss 0.2506 | feat_mse 0.1003 img_mse 0.0296 kl 0.1197 ce 0.1515 | 626s | peak VRAM 3.91 GB
+2026-12-02 04:08:47 | INFO | ep 1 step 70/261 loss 0.3245 | feat_mse 0.1174 img_mse 0.0267 kl 0.1595 ce 0.2280 | 748s | peak VRAM 3.91 GB
+2026-12-02 04:09:59 | INFO | ep 1 step 80/261 loss 0.2164 | feat_mse 0.0784 img_mse 0.0235 kl 0.0940 ce 0.1586 | 820s | peak VRAM 3.91 GB
+2026-12-02 04:11:12 | INFO | ep 2 step 90/261 loss 0.3431 | feat_mse 0.1570 img_mse 0.0247 kl 0.1451 ce 0.2025 | 893s | peak VRAM 3.91 GB
+2026-12-02 04:12:23 | INFO | ep 2 step 100/261 loss 0.2204 | feat_mse 0.0747 img_mse 0.0213 kl 0.1034 ce 0.1666 | 964s | peak VRAM 3.91 GB
+2026-12-02 04:13:36 | INFO | ep 2 step 110/261 loss 0.2127 | feat_mse 0.0788 img_mse 0.0180 kl 0.0910 ce 0.1587 | 1037s | peak VRAM 3.91 GB
+2026-12-02 04:14:46 | INFO | ep 2 step 120/261 loss 0.1982 | feat_mse 0.0759 img_mse 0.0187 kl 0.0857 ce 0.1403 | 1107s | peak VRAM 3.91 GB
+2026-12-02 04:16:00 | INFO | ep 2 step 130/261 loss 0.2585 | feat_mse 0.0923 img_mse 0.0189 kl 0.1072 ce 0.2062 | 1182s | peak VRAM 3.91 GB
+2026-12-02 04:17:14 | INFO | ep 2 step 140/261 loss 0.1841 | feat_mse 0.0736 img_mse 0.0169 kl 0.0924 ce 0.1117 | 1255s | peak VRAM 3.91 GB
+2026-12-02 04:18:27 | INFO | ep 2 step 150/261 loss 0.2141 | feat_mse 0.0698 img_mse 0.0174 kl 0.1133 ce 0.1579 | 1328s | peak VRAM 3.91 GB
+2026-12-02 04:20:39 | INFO | ep 2 step 160/261 loss 0.2319 | feat_mse 0.0813 img_mse 0.0171 kl 0.0953 ce 0.1888 | 1460s | peak VRAM 3.91 GB
+2026-12-02 04:21:49 | INFO | ep 2 step 170/261 loss 0.1709 | feat_mse 0.0661 img_mse 0.0171 kl 0.0759 ce 0.1165 | 1530s | peak VRAM 3.91 GB
+2026-12-02 04:22:59 | INFO | ep 3 step 180/261 loss 0.2506 | feat_mse 0.0870 img_mse 0.0163 kl 0.1264 ce 0.1844 | 1600s | peak VRAM 3.91 GB
+2026-12-02 04:24:13 | INFO | ep 3 step 190/261 loss 0.1827 | feat_mse 0.0649 img_mse 0.0143 kl 0.0885 ce 0.1329 | 1674s | peak VRAM 3.91 GB
+2026-12-02 04:25:27 | INFO | ep 3 step 200/261 loss 0.2539 | feat_mse 0.0771 img_mse 0.0145 kl 0.1351 ce 0.2039 | 1749s | peak VRAM 3.91 GB
+2026-12-02 04:27:49 | INFO | ep 3 step 210/261 loss 0.1425 | feat_mse 0.0591 img_mse 0.0132 kl 0.0491 ce 0.1044 | 1890s | peak VRAM 3.91 GB
+2026-12-02 04:29:21 | INFO | ep 3 step 220/261 loss 0.1973 | feat_mse 0.0639 img_mse 0.0126 kl 0.0949 ce 0.1594 | 1982s | peak VRAM 3.91 GB
+2026-12-02 04:30:35 | INFO | ep 3 step 230/261 loss 0.2855 | feat_mse 0.0922 img_mse 0.0143 kl 0.1501 ce 0.2223 | 2056s | peak VRAM 3.91 GB
+2026-12-02 04:32:47 | INFO | ep 3 step 240/261 loss 0.1659 | feat_mse 0.0587 img_mse 0.0137 kl 0.0687 ce 0.1322 | 2188s | peak VRAM 3.91 GB
+2026-12-02 04:34:08 | INFO | ep 3 step 250/261 loss 0.2030 | feat_mse 0.0671 img_mse 0.0109 kl 0.1047 ce 0.1562 | 2269s | peak VRAM 3.91 GB
+2026-12-02 04:35:24 | INFO | ep 3 step 260/261 loss 0.1968 | feat_mse 0.0581 img_mse 0.0144 kl 0.0998 ce 0.1633 | 2345s | peak VRAM 3.91 GB
+2026-12-02 04:35:31 | INFO | Training done in 39.2 min. LoRA adapter -> E:\VIT\VS_Code\ISL\outputs\student_lora (70.5 MB, limit 100 MB: OK)
+2026-12-02 04:35:33 | INFO | Loss curves -> E:\VIT\VS_Code\ISL\logs\train_loss.png

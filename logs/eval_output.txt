@@ -1,0 +1,54 @@
+
+==============================================================================
+ 1. MODEL EFFICIENCY (Student, loaded offline)
+==============================================================================
+Student model            : Qwen/Qwen2-VL-2B-Instruct + LoRA (4bit bitsandbytes NF4)
+Loaded parameters (exact): 2,227,450,368  (2.227 B)
+  of which LoRA          : 18,464,768
+Memory footprint         : 1,460.8 MB  (1.532 GB)  [weights + buffers]
+CUDA memory allocated    : 1,526.2 MB after load
+LoRA adapter on disk     : 70.5 MB (limit 100 MB)
+Load time                : 13.7 s
+Teacher model            : Qwen/Qwen2-VL-7B-Instruct  8,291,375,616 params, 16.58 GB in bf16
+Compression (size ratio) : 10.83x
+
+Test set: 150 frames from videos 351..500 (sequential by sorted video name: 1..350 train, 351..500 test); 299 queries
+Student inference: 3.41 s / query, peak CUDA memory 1,797 MB
+
+==============================================================================
+ 2. DETECTION ACCURACY - vehicle mAP on 150 test frames (1677 GT boxes)
+==============================================================================
+YOLOv11 + ByteTrack (skeleton) : mAP@0.5 = 0.4759   mAP@0.5:0.95 = 0.3079
+Teacher-refined proposals      : mAP@0.5 = 0.4746   mAP@0.5:0.95 = 0.3063   (parsed 100%)
+Student-refined proposals      : mAP@0.5 = 0.4759   mAP@0.5:0.95 = 0.3078   (parsed 100%)
+Student w/o LoRA (no KD)       : mAP@0.5 = 0.4705   mAP@0.5:0.95 = 0.3036   (parsed 100%)
+Per-class mAP@0.5 (student)    : car 0.446 (n=1563), truck 0.293 (n=59), bus 0.264 (n=32), motorcycle 0.453 (n=5), bicycle 0.228 (n=18)
+
+==============================================================================
+ 3. REASONING ACCURACY - relation query on 149 test frames
+==============================================================================
+Query template: 'Describe the position of the <A> at [box] relative to the <B> at [box]'
+Reference     : geometric answer from the GT boxes (left/right + closer/farther)
+
+              BLEU-4   ROUGE-L
+Teacher       0.7400    0.8741
+Student       0.7671    0.8897
+No-KD 2B      0.3191    0.6589
+Drop         -0.0271   -0.0156   (Teacher - Student; negative = student better)
+Relative BLEU drop: -3.7%
+Student vs Teacher answers (fidelity): BLEU-4 0.8970, ROUGE-L 0.9480
+
+Example [v351_f00000]
+  Q        : Describe the position of the car at [393,517,438,585] relative to the other car at [439,518,465,558]
+  Reference: The car is in line with the other car and about as far from the camera as the other car.
+  Teacher  : The car is to the left of the other car and closer to the camera than the other car.
+  Student  : The car is to the left of the other car and closer to the camera than the other car.
+
+==============================================================================
+ 4. PROJECT SCORE
+==============================================================================
+Final Score = (Teacher GB / Student GB) x (0.6 mAP + 0.4 BLEU)
+            = (16.58 / 1.532) x (0.6 x 0.4759 + 0.4 x 0.7671)
+            = 6.4132
+
+Saved E:\VIT\VS_Code\ISL\outputs\eval_results.json, E:\VIT\VS_Code\ISL\outputs\eval_predictions.json, E:\VIT\VS_Code\ISL\logs\eval_output.txt

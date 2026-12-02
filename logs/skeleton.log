@@ -1,0 +1,4 @@
+2026-12-02 01:05:35 | INFO | Tracked 500 frames of 500 videos in 40.0s (12.5 FPS) with yolo11s.pt + ByteTrack
+2026-12-02 01:05:35 | INFO | Saved proposals for 500 samples -> E:\VIT\VS_Code\ISL\data\proposals.json
+2026-12-02 01:05:37 | INFO | Skeleton-only vehicle mAP@0.5 on test = 0.4759 (mAP@0.5:0.95 = 0.3079, 1677 GT boxes)
+2026-12-02 01:05:37 | INFO | Visualisations (green = GT, red = tracks) -> E:\VIT\VS_Code\ISL\outputs\skeleton_vis

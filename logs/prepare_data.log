@@ -1,0 +1,2 @@
+2026-12-02 01:04:38 | INFO | Sequential split: videos 1..350 -> train, 351..500 -> test (no random split)
+2026-12-02 01:04:51 | INFO | Wrote E:\VIT\VS_Code\ISL\data\manifest.json: 500 videos, 350 train images, 150 test images, 1677 test GT vehicle boxes

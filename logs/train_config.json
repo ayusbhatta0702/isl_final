@@ -1,0 +1,20 @@
+{
+ "student": "Qwen/Qwen2-VL-2B-Instruct",
+ "quant": "4bit",
+ "epochs": 3,
+ "grad_accum": 8,
+ "lr": 0.0002,
+ "proj_lr": 0.001,
+ "lora_r": 16,
+ "lora_alpha": 32,
+ "w_feat": 1.0,
+ "w_img": 0.5,
+ "w_kl": 0.5,
+ "w_ce": 0.5,
+ "T": 2.0,
+ "limit": 0,
+ "teacher": "Qwen/Qwen2-VL-7B-Instruct",
+ "student_layer": 21,
+ "teacher_layer": 21,
+ "n_items": 695
+}
