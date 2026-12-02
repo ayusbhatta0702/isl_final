@@ -1,0 +1,1497 @@
+{
+ "v351_f00000__scene": {
+  "student": "SCENE: Nighttime driving on a two-lane road with trees lining both sides, illuminated by streetlights.\nKEEP: T1 car\nADD: None",
+  "teacher": "SCENE: A two-lane road at dusk with trees on both sides, illuminated by streetlights.\nKEEP: T1 car",
+  "reference": null
+ },
+ "v351_f00000__relation": {
+  "student": "The car is to the left of the other car and closer to the camera than the other car.",
+  "teacher": "The car is to the left of the other car and closer to the camera than the other car.",
+  "reference": "The car is in line with the other car and about as far from the camera as the other car."
+ },
+ "v352_f00000__scene": {
+  "student": "SCENE: A multi-lane highway under a clear blue sky with some trees and a concrete barrier.\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car\nADD: None",
+  "teacher": "SCENE: A multi-lane highway with concrete barriers and trees under a clear blue sky.\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car\n\nADD: None",
+  "reference": null
+ },
+ "v352_f00000__relation": {
+  "student": "The car is to the left of the other car and closer to the camera than the other car.",
+  "teacher": "The car is to the left of the other car and farther from the camera than the other car.",
+  "reference": "The car is to the left of the other car and about as far from the camera as the other car."
+ },
+ "v353_f00000__scene": {
+  "student": "SCENE: A busy street with multiple cars and a yellow truck, under a clear sky with some clouds.\n\nKEEP: T1 truck, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car, T10 car, T11 car, T12 car, T13 car, T14 truck\n\nADD: None",
+  "teacher": "SCENE: A busy street with cars and a yellow truck during daytime.\nKEEP: T1 truck, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car, T10 car, T11 car, T12 car, T13 car, T14 truck\n\nADD: None",
+  "reference": null
+ },
+ "v353_f00000__relation": {
+  "student": "The truck is to the right of the car and farther from the camera than the car.",
+  "teacher": "The truck is to the right of the car and farther from the camera than the car.",
+  "reference": "The truck is to the right of the car and closer to the camera than the car."
+ },
+ "v354_f00000__scene": {
+  "student": "SCENE: Nighttime city street intersection with green traffic lights, moderate traffic, wet road surface, and illuminated streetlights.\n\nKEEP: T1 car, T2 car, T3 car, T4 bus, T5 motorcycle, T6 truck, T7 car\n\nADD: None",
+  "teacher": "SCENE: Nighttime city intersection with green traffic lights, snowfall, and various vehicles stopped at the intersection.\n\nKEEP: T1 car, T2 car, T3 car, T4 bus, T5 motorcycle, T6 truck, T7 car\n\nADD: None",
+  "reference": null
+ },
+ "v354_f00000__relation": {
+  "student": "The car is to the right of the motorcycle and farther from the camera than the motorcycle.",
+  "teacher": "The car is to the right of the motorcycle and farther from the camera than the motorcycle.",
+  "reference": "The car is to the right of the motorcycle and closer to the camera than the motorcycle."
+ },
+ "v355_f00000__scene": {
+  "student": "SCENE: Nighttime driving on a snowy street with a single street light illuminating the area.\nKEEP: T1 car\nADD: None",
+  "teacher": "SCENE: Nighttime street with moonlight, snow on the side, and some streetlights.\nKEEP: T1 car\nADD: None",
+  "reference": null
+ },
+ "v355_f00000__relation": {
+  "student": "The car is to the left of the other car and closer to the camera than the other car.",
+  "teacher": "The car is to the left of the other car and closer to the camera than the other car.",
+  "reference": "The car is to the left of the other car and closer to the camera than the other car."
+ },
+ "v356_f00000__scene": {
+  "student": "SCENE: Nighttime driving on a multi-lane highway with illuminated streetlights and a bridge in the background.\nKEEP: T1 car, T2 car\nADD: None",
+  "teacher": "SCENE: Nighttime driving on a multi-lane highway with illuminated streetlights and a billboard in the background.\nKEEP: T1 car, T2 car\nADD: None",
+  "reference": null
+ },
+ "v356_f00000__relation": {
+  "student": "The bus is to the right of the car and farther from the camera than the car.",
+  "teacher": "The bus is to the right of and farther from the car.",
+  "reference": "The bus is to the right of the car and farther from the camera than the car."
+ },
+ "v357_f00000__scene": {
+  "student": "SCENE: Nighttime city street with moderate traffic, illuminated by streetlights.\nKEEP: T1 car, T2 car\nADD: None",
+  "teacher": "SCENE: Nighttime city street with cars at an intersection.\nKEEP: T1 car\nADD: None",
+  "reference": null
+ },
+ "v357_f00000__relation": {
+  "student": "The car is to the right of the other car and farther from the camera than the other car.",
+  "teacher": "The car is to the right of the other car and farther from the camera than the other car.",
+  "reference": "The car is to the right of the other car and closer to the camera than the other car."
+ },
+ "v358_f00000__scene": {
+  "student": "SCENE: Nighttime driving on a wet road with green traffic lights and illuminated streetlights.\nKEEP: None\nADD: None",
+  "teacher": "SCENE: Nighttime driving on an empty road with green traffic lights and illuminated streetlights.\nKEEP: None\nADD: None",
+  "reference": null
+ },
+ "v358_f00000__relation": {
+  "student": "The car is to the left of the other car and closer to the camera than the other car.",
+  "teacher": "The car is to the right of the other car and farther from the camera than the other car.",
+  "reference": "The car is in line with the other car and about as far from the camera as the other car."
+ },
+ "v359_f00000__scene": {
+  "student": "SCENE: A busy city street with a truck, cars, and a person walking under a clear blue sky.\nKEEP: T1 car, T2 car, T3 car, T4 truck, T5 car, T6 car, T7 car\nADD: None",
+  "teacher": "SCENE: A busy street with a large truck and several cars, with a clear blue sky and sunlight reflecting off the vehicles.\nKEEP: T1 truck, T2 car, T3 car, T4 truck, T5 car, T6 car, T7 car\nADD: None",
+  "reference": null
+ },
+ "v359_f00000__relation": {
+  "student": "The truck is to the left of and closer to the camera than the car.",
+  "teacher": "The truck is to the left of and closer to the camera than the car.",
+  "reference": "The truck is to the left of the car and closer to the camera than the car."
+ },
+ "v360_f00000__scene": {
+  "student": "SCENE: Nighttime city street with moderate traffic, illuminated by streetlights and vehicle headlights.\n\nKEEP: T1 car, T2 car, T3 car, T4 car\n\nADD: None",
+  "teacher": "SCENE: Nighttime city street with traffic lights and various vehicles stopped at an intersection.\nKEEP: T1 car, T2 car, T3 car, T4 car\nADD: None",
+  "reference": null
+ },
+ "v360_f00000__relation": {
+  "student": "The car is to the left of the other car and closer to the camera than the other car.",
+  "teacher": "The car is to the left of the other car and closer to the camera than the other car.",
+  "reference": "The car is to the left of the other car and closer to the camera than the other car."
+ },
+ "v361_f00000__scene": {
+  "student": "SCENE: Nighttime driving on a snowy road with illuminated streetlights and a few cars on the road.\nKEEP: T1 car, T2 car, T3 car\nADD: None",
+  "teacher": "SCENE: Nighttime driving on a snowy road with streetlights illuminating the area.\n\nKEEP: T1 car, T2 car, T3 car\n\nADD: None",
+  "reference": null
+ },
+ "v361_f00000__relation": {
+  "student": "The car is to the right of the truck and farther from the camera than the truck.",
+  "teacher": "The car is to the right of the truck and farther from the camera than the truck.",
+  "reference": "The car is to the right of the truck and closer to the camera than the truck."
+ },
+ "v362_f00000__scene": {
+  "student": "SCENE: A busy city street with snow on the ground, traffic lights, and buildings in the background.\nKEEP: T2 car, T3 car, T4 car, T5 car, T6 truck, T7 car, T8 truck, T9 car\nADD: None",
+  "teacher": "SCENE: A snowy city street with buildings, traffic lights, and a green minivan stopped at an intersection.\nKEEP: T2 car, T3 car, T4 car, T5 car, T6 truck, T7 car, T8 truck, T9 car\nADD: None",
+  "reference": null
+ },
+ "v362_f00000__relation": {
+  "student": "The car is to the left of the bus and closer to the camera than the bus.",
+  "teacher": "The car is to the left of and about as far from the camera as the bus.",
+  "reference": "The car is to the left of the bus and closer to the camera than the bus."
+ },
+ "v363_f00000__scene": {
+  "student": "SCENE: Nighttime parking lot with snow on the ground, moonlight illuminating the area.\nKEEP: T1 car, T2 car\nADD: None",
+  "teacher": "SCENE: The image shows a nighttime scene with a moon visible in the sky, a snowy ground, and a parking lot with some vehicles.\nKEEP: T1 car, T2 car\nADD: None",
+  "reference": null
+ },
+ "v363_f00000__relation": {
+  "student": "The car is to the left of the other car and closer to the camera than the other car.",
+  "teacher": "The car is to the left of the other car and closer to the camera than the other car.",
+  "reference": "The car is to the left of the other car and closer to the camera than the other car."
+ },
+ "v364_f00000__scene": {
+  "student": "SCENE: Nighttime city street with snow, wet road, and illuminated signs.\nKEEP: T1 car, T2 car, T3 bus, T4 car, T5 car, T6 car, T7 car\nADD: None",
+  "teacher": "SCENE: Nighttime city street with snow, traffic lights, and parked cars.\n\nKEEP: T3 bus\n\nADD: None",
+  "reference": null
+ },
+ "v364_f00000__relation": {
+  "student": "The bus is to the right of the car and farther from the camera than the car.",
+  "teacher": "The bus is to the right of the car and farther from the camera than the car.",
+  "reference": "The bus is to the right of the car and about as far from the camera as the car."
+ },
+ "v365_f00000__scene": {
+  "student": "SCENE: Nighttime city street with snow on the ground, illuminated by streetlights and store signs.\n\nKEEP: T1 car, T2 bus, T3 car, T4 car, T5 car\n\nADD: None",
+  "teacher": "SCENE: Nighttime city street with traffic lights, snow on the ground, and illuminated store signs.\nKEEP: T1 car, T2 bus, T3 car, T4 car, T5 car\nADD: None",
+  "reference": null
+ },
+ "v365_f00000__relation": {
+  "student": "The car is to the right of the truck and farther from the camera than the truck.",
+  "teacher": "The car is to the right of the truck and farther from the camera than the truck.",
+  "reference": "The car is to the left of the truck and closer to the camera than the truck."
+ },
+ "v366_f00000__scene": {
+  "student": "SCENE: A busy highway with multiple cars, some with snow on the ground, under an overcast sky.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car\n\nADD: None",
+  "teacher": "SCENE: A busy highway with multiple cars and a bridge in the background, overcast sky, and some snow on the ground.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car\n\nADD: None",
+  "reference": null
+ },
+ "v366_f00000__relation": {
+  "student": "The car is to the right of the bus and farther from the camera than the bus.",
+  "teacher": "The car is in line with the bus and closer to the camera than the bus.",
+  "reference": "The car is to the right of the bus and closer to the camera than the bus."
+ },
+ "v367_f00000__scene": {
+  "student": "SCENE: Nighttime city street with snow, parked cars, and illuminated streetlights.\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car\nADD: None",
+  "teacher": "SCENE: A snowy street at night with parked cars and illuminated streetlights.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car\n\nADD: None",
+  "reference": null
+ },
+ "v367_f00000__relation": {
+  "student": "The car is to the right of the other car and farther from the camera than the other car.",
+  "teacher": "The car is to the right of the other car and farther from the camera than the other car.",
+  "reference": "The car is to the right of the other car and closer to the camera than the other car."
+ },
+ "v368_f00000__scene": {
+  "student": "SCENE: Nighttime city street with snow, traffic lights, and pedestrians.\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car\nADD: None",
+  "teacher": "SCENE: A snowy night street with cars parked along the side, pedestrians walking, and snow falling.\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car\nADD: None",
+  "reference": null
+ },
+ "v368_f00000__relation": {
+  "student": "The car is to the left of the other car and closer to the camera than the other car.",
+  "teacher": "The car is to the left of the other car and closer to the camera than the other car.",
+  "reference": "The car is to the left of the other car and about as far from the camera as the other car."
+ },
+ "v369_f00000__scene": {
+  "student": "SCENE: Nighttime city street with snowfall, traffic lights, and illuminated signs.\nKEEP: T1 car, T2 truck, T3 car, T4 car, T5 car\nADD: None",
+  "teacher": "SCENE: Nighttime city intersection with snowfall, traffic lights, and various vehicles.\n\nKEEP: T2 truck, T3 car, T4 car, T5 car\n\nADD: None",
+  "reference": null
+ },
+ "v369_f00000__relation": {
+  "student": "The car is to the left of the truck and closer to the camera than the truck.",
+  "teacher": "The car is to the left of the truck and closer to the camera than the truck.",
+  "reference": "The car is to the left of the truck and closer to the camera than the truck."
+ },
+ "v370_f00000__scene": {
+  "student": "SCENE: Nighttime city street with parked cars and buildings.\nKEEP: T1 car, T2 car, T3 car, T4 car\nADD: None",
+  "teacher": "SCENE: Nighttime city street with parked cars and buildings.\n\nKEEP: T1 car, T2 car, T3 car\n\nADD: None",
+  "reference": null
+ },
+ "v370_f00000__relation": {
+  "student": "The car is to the right of the other car and farther from the camera than the other car.",
+  "teacher": "The car is to the right of the other car and farther from the camera than the other car.",
+  "reference": "The car is to the right of the other car and about as far from the camera as the other car."
+ },
+ "v371_f00000__scene": {
+  "student": "SCENE: A city street with trees and buildings, clear weather, and moderate lighting.\nKEEP: T1 car\nADD: None",
+  "teacher": "SCENE: A city street with trees, buildings, and pedestrians during the day.\nKEEP: T1 car\nADD: None",
+  "reference": null
+ },
+ "v371_f00000__relation": {
+  "student": "The car is to the right of the bicycle and farther from the camera than the bicycle.",
+  "teacher": "The car is to the right of the bicycle and farther from the camera than the bicycle.",
+  "reference": "The car is to the right of the bicycle and closer to the camera than the bicycle."
+ },
+ "v372_f00000__scene": {
+  "student": "SCENE: Nighttime city street with parked cars and trucks, illuminated by streetlights.\n\nKEEP: T1 car, T2 truck, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car, T10 car, T11 car, T12 car\n\nADD: None",
+  "teacher": "SCENE: A dark city street at night with parked cars and a few vehicles driving, illuminated by streetlights.\n\nKEEP: T1 car, T2 truck, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car, T10 car, T11 car, T12 car\n\nADD: None",
+  "reference": null
+ },
+ "v372_f00000__relation": {
+  "student": "The car is to the right of the other car and farther from the camera than the other car.",
+  "teacher": "The car is to the right of the other car and farther from the camera than the other car.",
+  "reference": "The car is to the right of the other car and closer to the camera than the other car."
+ },
+ "v373_f00000__scene": {
+  "student": "SCENE: Nighttime city street with parked cars and illuminated streetlights.\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car\nADD: None",
+  "teacher": "SCENE: Nighttime city street with multiple cars and a truck stopped at an intersection, illuminated by streetlights.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car\n\nADD: None",
+  "reference": null
+ },
+ "v373_f00000__relation": {
+  "student": "The truck is to the right of the car and farther from the camera than the car.",
+  "teacher": "The truck is to the right of and farther from the camera than the car.",
+  "reference": "The truck is to the right of the car and closer to the camera than the car."
+ },
+ "v374_f00000__scene": {
+  "student": "SCENE: A busy city street with tall buildings, clear blue sky, and bright sunlight.\nKEEP: T1 bus, T2 truck, T3 car\nADD: None",
+  "teacher": "SCENE: A busy city street with modern buildings, clear skies, and bright sunlight.\nKEEP: T1 bus, T2 truck, T3 car\nADD: None",
+  "reference": null
+ },
+ "v374_f00000__relation": {
+  "student": "The bus is to the left of and closer to the camera than the car.",
+  "teacher": "The bus is to the left of and about as far from the camera as the car.",
+  "reference": "The bus is to the left of the car and farther from the camera than the car."
+ },
+ "v375_f00000__scene": {
+  "student": "SCENE: Nighttime city street with wet surfaces, parked cars, and illuminated buildings.\nKEEP: T1 car, T2 car\nADD: None",
+  "teacher": "SCENE: Dark city street at night with wet road, illuminated by streetlights and parked cars.\nKEEP: T1 car, T2 car\nADD: None",
+  "reference": null
+ },
+ "v375_f00000__relation": {
+  "student": "The car is to the right of the other car and farther from the camera than the other car.",
+  "teacher": "The car is to the right of the other car and farther from the camera than the other car.",
+  "reference": "The car is in line with the other car and closer to the camera than the other car."
+ },
+ "v376_f00000__scene": {
+  "student": "SCENE: Rainy day with wet road, traffic lights, and buildings in the background.\nKEEP: T1 car, T2 car, T3 bus, T4 bus, T5 bus, T6 car, T7 bus\nADD: None",
+  "teacher": "SCENE: Rainy day with wet roads, traffic lights, and buildings in the background.\nKEEP: T1 car, T2 car, T3 bus, T4 bus, T5 bus, T6 car\nADD: None",
+  "reference": null
+ },
+ "v376_f00000__relation": {
+  "student": "The car is to the left of the bus and closer to the camera than the bus.",
+  "teacher": "The car is to the left of and about as far from the camera as the bus.",
+  "reference": "The car is to the left of the bus and closer to the camera than the bus."
+ },
+ "v377_f00000__scene": {
+  "student": "SCENE: A busy intersection with multiple trucks and cars, clear blue sky, bright sunlight.\nKEEP: T1 truck, T2 truck, T3 truck, T4 car, T5 car, T6 car\nADD: None",
+  "teacher": "SCENE: A busy intersection with multiple vehicles, including trucks and cars, under a clear blue sky.\nKEEP: T1 truck, T2 truck, T3 truck, T4 car, T5 car\nADD: None",
+  "reference": null
+ },
+ "v377_f00000__relation": {
+  "student": "The truck is to the left of and closer to the camera than the car.",
+  "teacher": "The truck is to the left of and farther from the car.",
+  "reference": "The truck is to the left of the car and about as far from the camera as the car."
+ },
+ "v378_f00000__scene": {
+  "student": "SCENE: Rainy day with wet road surface, buildings in the background, and overcast sky.\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car\nADD: None",
+  "teacher": "SCENE: A rainy day with wet roads, parked cars, and buildings in the background.\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car\n\nADD: None",
+  "reference": null
+ },
+ "v378_f00000__relation": {
+  "student": "The car is to the right of the other car and farther from the camera than the other car.",
+  "teacher": "The car is to the right of the other car and farther from the camera than the other car.",
+  "reference": "The car is to the right of the other car and about as far from the camera as the other car."
+ },
+ "v379_f00000__scene": {
+  "student": "SCENE: A busy intersection with cars parked along the street, wet conditions, and a red light.\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car\nADD: None",
+  "teacher": "SCENE: A busy urban intersection with cars parked along the street, a no right turn on red sign, and a cloudy sky.\n\nKEEP: T1 car, T2 car, T3 car\n\nADD: None",
+  "reference": null
+ },
+ "v379_f00000__relation": {
+  "student": "The car is to the right of the truck and farther from the camera than the truck.",
+  "teacher": "The car is to the right of the truck and farther from the camera than the truck.",
+  "reference": "The car is to the right of the truck and closer to the camera than the truck."
+ },
+ "v380_f00000__scene": {
+  "student": "SCENE: A busy city street with heavy traffic, rain, and wet conditions.\n\nKEEP: T1 car, T2 car, T3 car, T4 truck, T5 car, T6 car, T7 car, T8 car, T9 truck\n\nADD: None",
+  "teacher": "SCENE: A busy city street with heavy traffic, rain, and wet road conditions.\nKEEP: T1 car, T2 car, T3 car, T4 truck, T5 car, T6 car, T7 car, T8 car, T9 truck\nADD: None",
+  "reference": null
+ },
+ "v380_f00000__relation": {
+  "student": "The truck is to the left of the car and closer to the camera than the car.",
+  "teacher": "The truck is to the left of the car and closer to the camera than the car.",
+  "reference": "The truck is to the left of the car and farther from the camera than the car."
+ },
+ "v381_f00000__scene": {
+  "student": "SCENE: Rainy day in an urban area with multiple vehicles at an intersection.\nKEEP: T1 truck, T2 car, T3 car, T4 car\nADD: None",
+  "teacher": "SCENE: Rainy day in a city street with cars, trucks, and pedestrians.\n\nKEEP: T1 truck, T2 car, T3 car, T4 car\n\nADD: None",
+  "reference": null
+ },
+ "v381_f00000__relation": {
+  "student": "The car is to the left of the truck and closer to the camera than the truck.",
+  "teacher": "The car is to the left of the truck and closer to the camera than the truck.",
+  "reference": "The car is to the left of the truck and closer to the camera than the truck."
+ },
+ "v382_f00000__scene": {
+  "student": "SCENE: Rainy day with wet road conditions, cars parked along the street, and pedestrians walking.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 truck, T6 car, T7 car, T8 car, T9 car, T10 car, T11 car, T12 motorcycle\n\nADD: None",
+  "teacher": "SCENE: A rainy day with cars parked along the street, and a white Prius driving through the rain.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 truck, T6 car, T7 car, T8 car, T9 car, T10 car, T11 car, T12 motorcycle\n\nADD: None",
+  "reference": null
+ },
+ "v382_f00000__relation": {
+  "student": "The car is to the left of the truck and closer to the camera than the truck.",
+  "teacher": "The car is to the left of the truck and closer to the camera than the truck.",
+  "reference": "The car is to the left of the truck and closer to the camera than the truck."
+ },
+ "v383_f00000__scene": {
+  "student": "SCENE: A rainy day with wet roads, cars parked along the street, and buildings lining the street.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 truck, T6 car, T7 car, T8 car, T9 car, T10 car, T11 car, T12 car, T13 car, T14 car, T15 car\n\nADD: None",
+  "teacher": "SCENE: A rainy day with light traffic on a city street with buildings lining both sides.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 truck, T6 car, T7 car, T8 car, T9 car, T10 car, T11 car, T12 car, T13 car, T14 car, T15 car\n\nADD: None",
+  "reference": null
+ },
+ "v383_f00000__relation": {
+  "student": "The car is to the right of the other car and farther from the camera than the other car.",
+  "teacher": "The car is to the right of the other car and farther from the camera than the other car.",
+  "reference": "The car is to the right of the other car and about as far from the camera as the other car."
+ },
+ "v384_f00000__scene": {
+  "student": "SCENE: A busy street with multiple cars and trucks, under a cloudy sky with some sunlight.\n\nKEEP: T1 truck, T2 car, T3 car, T4 car, T5 car, T6 truck, T7 car, T8 truck, T9 car, T10 car, T11 car\n\nADD: None",
+  "teacher": "SCENE: A busy street with cars and trucks, overcast sky, dusk lighting.\nKEEP: T1 truck, T2 car, T3 car, T4 car, T5 car, T6 truck, T7 car, T8 truck, T9 car, T10 car, T11 car.\nADD: None.",
+  "reference": null
+ },
+ "v384_f00000__relation": {
+  "student": "The car is to the right of the other car and farther from the camera than the other car.",
+  "teacher": "The car is to the right of the other car and farther from the camera than the other car.",
+  "reference": "The car is to the right of the other car and closer to the camera than the other car."
+ },
+ "v385_f00000__scene": {
+  "student": "SCENE: A city street with tall buildings, clear weather, and bright sunlight.\n\nKEEP: T1 truck, T2 truck, T3 car, T4 car, T5 truck, T6 car, T7 car\n\nADD: None",
+  "teacher": "SCENE: A city street with buildings, pedestrians, and various vehicles including trucks and cars.\nKEEP: T1 truck, T2 truck, T3 car, T4 car, T5 truck, T6 car, T7 car\nADD: None",
+  "reference": null
+ },
+ "v385_f00000__relation": {
+  "student": "The car is to the right of the truck and farther from the camera than the truck.",
+  "teacher": "The car is to the right of the truck and farther from the camera than the truck.",
+  "reference": "The car is to the right of the truck and closer to the camera than the truck."
+ },
+ "v386_f00000__scene": {
+  "student": "SCENE: Nighttime city intersection with rain, red traffic lights, and two yellow taxis.\nKEEP: T1 car, T2 car\nADD: None",
+  "teacher": "SCENE: Rainy night with traffic lights and wet road conditions.\n\nKEEP: T1 car\n\nADD: None",
+  "reference": null
+ },
+ "v386_f00000__relation": {
+  "student": "The car is to the right of the other car and farther from the camera than the other car.",
+  "teacher": "The car is to the right of the other car and farther from the camera than the other car.",
+  "reference": "The car is to the right of the other car and closer to the camera than the other car."
+ },
+ "v387_f00000__scene": {
+  "student": "SCENE: Nighttime city street with moderate traffic, illuminated by streetlights and building lights.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car\n\nADD: None",
+  "teacher": "SCENE: Nighttime city street with traffic lights, buildings, and parked cars.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car\n\nADD: None",
+  "reference": null
+ },
+ "v387_f00000__relation": {
+  "student": "The car is to the right of the other car and farther from the camera than the other car.",
+  "teacher": "The car is to the left of the other car and closer to the camera than the other car.",
+  "reference": "The car is to the left of the other car and farther from the camera than the other car."
+ },
+ "v388_f00000__scene": {
+  "student": "SCENE: Nighttime driving on a multi-lane highway with illuminated signs and moderate traffic.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car\n\nADD: None",
+  "teacher": "SCENE: Nighttime driving on a multi-lane highway with illuminated exit signs and city lights in the background.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car\n\nADD: None",
+  "reference": null
+ },
+ "v388_f00000__relation": {
+  "student": "The car is to the left of the other car and closer to the camera than the other car.",
+  "teacher": "The car is to the left of the other car and farther from the camera than the other car.",
+  "reference": "The car is to the left of the other car and about as far from the camera as the other car."
+ },
+ "v389_f00000__scene": {
+  "student": "SCENE: Nighttime city street with moderate traffic, illuminated by streetlights and vehicle headlights.\n\nKEEP: T1 car, T2 car, T3 car\n\nADD: None",
+  "teacher": "SCENE: Nighttime city street with moderate traffic, illuminated by streetlights and vehicle headlights.\n\nKEEP: T1 car, T2 car, T3 car\n\nADD: None",
+  "reference": null
+ },
+ "v389_f00000__relation": {
+  "student": "The car is to the right of the other car and farther from the camera than the other car.",
+  "teacher": "The car is to the right of the other car and farther from the camera than the other car.",
+  "reference": "The car is to the right of the other car and closer to the camera than the other car."
+ },
+ "v390_f00000__scene": {
+  "student": "SCENE: Nighttime city street with parked cars and trucks, illuminated by streetlights.\n\nKEEP: T1 truck, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car, T10 car\n\nADD: None",
+  "teacher": "SCENE: Nighttime city street with parked cars and a white van, illuminated by streetlights.\n\nKEEP: T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car, T10 car\n\nADD: None",
+  "reference": null
+ },
+ "v390_f00000__relation": {
+  "student": "The car is to the right of the other car and farther from the camera than the other car.",
+  "teacher": "The car is to the right of the other car and farther from the camera than the other car.",
+  "reference": "The car is to the right of the other car and closer to the camera than the other car."
+ },
+ "v391_f00000__scene": {
+  "student": "SCENE: A city street with cars parked along the curb, pedestrians walking, and buildings lining the street.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car\n\nADD: None",
+  "teacher": "SCENE: A busy city street with cars parked along the sides, traffic lights, and pedestrians walking.\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car\nADD: None",
+  "reference": null
+ },
+ "v391_f00000__relation": {
+  "student": "The car is to the right of the other car and farther from the camera than the other car.",
+  "teacher": "The car is to the right of the other car and farther from the camera than the other car.",
+  "reference": "The car is to the right of the other car and closer to the camera than the other car."
+ },
+ "v392_f00000__scene": {
+  "student": "SCENE: A busy street with multiple cars and a tall building in the background, under a partly cloudy sky.\nKEEP: T1 car, T2 car, T3 car, T4 car\nADD: None",
+  "teacher": "SCENE: A busy road with cars and a taxi, surrounded by trees and a building in the background.\nKEEP: T1 car, T2 car, T3 car, T4 car\nADD: None",
+  "reference": null
+ },
+ "v392_f00000__relation": {
+  "student": "The car is to the right of the truck and farther from the camera than the truck.",
+  "teacher": "The car is to the left of the truck and closer to the camera than the truck.",
+  "reference": "The car is to the left of the truck and closer to the camera than the truck."
+ },
+ "v393_f00000__scene": {
+  "student": "SCENE: A quiet residential street with parked cars and a cloudy sky.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car\n\nADD: None",
+  "teacher": "SCENE: A residential street with cars parked along the curb, a black SUV stopped at an intersection, and overcast sky with some sunlight breaking through.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car\n\nADD: None",
+  "reference": null
+ },
+ "v393_f00000__relation": {
+  "student": "The car is to the left of the other car and closer to the camera than the other car.",
+  "teacher": "The car is to the left of the other car and closer to the camera than the other car.",
+  "reference": "The car is to the left of the other car and closer to the camera than the other car."
+ },
+ "v394_f00000__scene": {
+  "student": "SCENE: A busy city street with cars stopped at an intersection under a clear sky.\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car\nADD: None",
+  "teacher": "SCENE: A busy city street with cars parked along the sides, traffic lights, and buildings in the background.\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car\nADD: None",
+  "reference": null
+ },
+ "v394_f00000__relation": {
+  "student": "The car is to the left of the other car and closer to the camera than the other car.",
+  "teacher": "The car is to the left of the other car and closer to the camera than the other car.",
+  "reference": "The car is to the left of the other car and closer to the camera than the other car."
+ },
+ "v395_f00000__scene": {
+  "student": "SCENE: A quiet street with parked cars and trees casting shadows on the road.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car, T10 car, T11 car, T12 car, T13 car\n\nADD: None",
+  "teacher": "SCENE: A quiet residential street with trees casting shadows, clear weather, and bright sunlight.\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car, T10 car, T11 car, T12 car, T13 car\nADD: None",
+  "reference": null
+ },
+ "v395_f00000__relation": {
+  "student": "The car is to the right of the other car and farther from the camera than the other car.",
+  "teacher": "The car is to the left of the other car and closer to the camera than the other car.",
+  "reference": "The car is to the left of the other car and farther from the camera than the other car."
+ },
+ "v396_f00000__scene": {
+  "student": "SCENE: A busy city street with tall buildings, pedestrians, and various vehicles including cars and trucks.\n\nKEEP: T1 car, T2 truck, T3 car, T4 truck, T5 truck, T6 truck, T7 bicycle, T8 truck, T9 car, T10 car\n\nADD: None",
+  "teacher": "SCENE: A busy city street with tall buildings, clear skies, and moderate traffic.\n\nKEEP: T1 car, T2 truck, T3 car, T4 truck, T5 truck, T6 truck, T7 bicycle, T8 truck, T9 car, T10 car\n\nADD: None",
+  "reference": null
+ },
+ "v396_f00000__relation": {
+  "student": "The car is to the right of the truck and farther from the camera than the truck.",
+  "teacher": "The car is in line with the truck and closer to the camera than the truck.",
+  "reference": "The car is to the right of the truck and closer to the camera than the truck."
+ },
+ "v397_f00000__scene": {
+  "student": "SCENE: A city street with tall buildings, clear weather, and bright sunlight.\nKEEP: T1 car, T2 car, T3 car, T4 truck\nADD: None",
+  "teacher": "SCENE: A city street with multiple cars and trucks, clear weather, and bright sunlight.\nKEEP: T1 car, T2 car, T3 car, T4 truck\nADD: None",
+  "reference": null
+ },
+ "v397_f00000__relation": {
+  "student": "The car is to the left of the other car and closer to the camera than the other car.",
+  "teacher": "The car is to the left of the other car and closer to the camera than the other car.",
+  "reference": "The car is to the left of the other car and closer to the camera than the other car."
+ },
+ "v398_f00000__scene": {
+  "student": "SCENE: A quiet street with cars parked along both sides, trees lining the street, and a clear sky.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car\n\nADD: None",
+  "teacher": "SCENE: A city street with multiple cars parked along the sides, a clear sky, and a well-lit environment.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car\n\nADD: None",
+  "reference": null
+ },
+ "v398_f00000__relation": {
+  "student": "The car is to the right of the other car and farther from the camera than the other car.",
+  "teacher": "The car is to the right of the other car and farther from the camera than the other car.",
+  "reference": "The car is to the right of the other car and about as far from the camera as the other car."
+ },
+ "v399_f00000__scene": {
+  "student": "SCENE: A busy street with pedestrians and a cleaner's shop, under a cloudy sky.\nKEEP: None\nADD: None",
+  "teacher": "SCENE: The image shows a busy street corner with pedestrians walking past a cleaners shop. The weather appears to be clear, and the lighting is bright.\nKEEP: None\nADD: None",
+  "reference": null
+ },
+ "v399_f00000__relation": {
+  "student": "The bicycle is to the right of the car and farther from the camera than the car.",
+  "teacher": "The bicycle is to the right of and about as far from the camera as the car.",
+  "reference": "The bicycle is in line with the car and about as far from the camera as the car."
+ },
+ "v400_f00000__scene": {
+  "student": "SCENE: A busy city street with multiple cars and trucks, including a construction site, at dusk with a warm glow from the setting sun.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 bus, T6 car, T7 car, T8 truck, T9 car, T10 truck\n\nADD: None",
+  "teacher": "SCENE: A busy urban intersection with construction and traffic signs, under a cloudy sky.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 bus, T6 car, T7 car, T8 truck, T9 car, T10 truck\n\nADD: None",
+  "reference": null
+ },
+ "v400_f00000__relation": {
+  "student": "The truck is to the left of and closer to the camera than the car.",
+  "teacher": "The truck is to the left of the car and closer to the camera than the car.",
+  "reference": "The truck is to the left of the car and closer to the camera than the car."
+ },
+ "v401_f00000__scene": {
+  "student": "SCENE: A busy highway with multiple vehicles, including cars and trucks, under a cloudy sky with some sunlight.\n\nKEEP: T1 car, T2 car, T3 truck, T4 truck, T5 car, T6 car, T7 truck\n\nADD: None",
+  "teacher": "SCENE: A busy highway with multiple vehicles, including trucks and cars, under an overcast sky.\n\nKEEP: T2 car, T3 truck, T4 truck, T5 car, T6 car\n\nADD: None",
+  "reference": null
+ },
+ "v401_f00000__relation": {
+  "student": "The truck is to the left of and closer to the camera than the car.",
+  "teacher": "The truck is to the left of and closer to the camera than the car.",
+  "reference": "The truck is to the left of the car and farther from the camera than the car."
+ },
+ "v402_f00000__scene": {
+  "student": "SCENE: A city street with cars parked along both sides, wet from recent rain, with buildings lining the street.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car, T10 car, T11 car, T12 car, T13 car\n\nADD: None",
+  "teacher": "SCENE: A city street with cars parked along both sides, some pedestrians crossing, and a snowy sidewalk.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car, T10 car, T11 car, T12 car, T13 car\n\nADD: None",
+  "reference": null
+ },
+ "v402_f00000__relation": {
+  "student": "The car is to the left of the bicycle and closer to the camera than the bicycle.",
+  "teacher": "The car is to the left of the bicycle and closer to the camera than the bicycle.",
+  "reference": "The car is to the left of the bicycle and closer to the camera than the bicycle."
+ },
+ "v403_f00000__scene": {
+  "student": "SCENE: Nighttime city street with green traffic light, parked cars, and buildings in the background.\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car, T10 car\nADD: None",
+  "teacher": "SCENE: The image shows a night-time scene with a green traffic light at an intersection. There are several cars parked along the street and some vehicles moving in the distance.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car, T10 car\n\nADD: None",
+  "reference": null
+ },
+ "v403_f00000__relation": {
+  "student": "The car is to the left of the other car and closer to the camera than the other car.",
+  "teacher": "The car is to the left of the other car and closer to the camera than the other car.",
+  "reference": "The car is to the left of the other car and closer to the camera than the other car."
+ },
+ "v404_f00000__scene": {
+  "student": "SCENE: Nighttime city street with rain, illuminated by streetlights and vehicle headlights.\nKEEP: T1 car, T2 car\nADD: None",
+  "teacher": "SCENE: Nighttime city street with moderate traffic, raindrops on the windshield, and streetlights illuminating the scene.\n\nKEEP: T1 car\n\nADD: None",
+  "reference": null
+ },
+ "v404_f00000__relation": {
+  "student": "The car is to the right of the other car and farther from the camera than the other car.",
+  "teacher": "The car is to the right of the other car and farther from the camera than the other car.",
+  "reference": "The car is to the right of the other car and closer to the camera than the other car."
+ },
+ "v405_f00000__scene": {
+  "student": "SCENE: Nighttime city street with parked cars and illuminated buildings.\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car\nADD: None",
+  "teacher": "SCENE: Nighttime city street with parked cars on both sides, illuminated by streetlights.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car\n\nADD: None",
+  "reference": null
+ },
+ "v405_f00000__relation": {
+  "student": "The car is to the right of the other car and farther from the camera than the other car.",
+  "teacher": "The car is to the right of the other car and farther from the camera than the other car.",
+  "reference": "The car is to the right of the other car and closer to the camera than the other car."
+ },
+ "v406_f00000__scene": {
+  "student": "SCENE: Nighttime city street with parked cars and buildings, illuminated by streetlights.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 truck, T6 car, T7 car\n\nADD: None",
+  "teacher": "SCENE: A quiet residential street at night, with parked cars and dim streetlights.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 truck, T6 car, T7 car\n\nADD: None",
+  "reference": null
+ },
+ "v406_f00000__relation": {
+  "student": "The car is to the left of the other car and closer to the camera than the other car.",
+  "teacher": "The car is to the left of and closer to the camera than the other car.",
+  "reference": "The car is to the right of the other car and farther from the camera than the other car."
+ },
+ "v407_f00000__scene": {
+  "student": "SCENE: Nighttime city street with moderate traffic, illuminated by streetlights and building lights.\nKEEP: T1 car\nADD: None",
+  "teacher": "SCENE: Nighttime city street with moderate traffic and illuminated buildings.\nKEEP: T1 car\nADD: None",
+  "reference": null
+ },
+ "v407_f00000__relation": {
+  "student": "The car is to the right of the other car and farther from the camera than the other car.",
+  "teacher": "The car is to the right of the other car and farther from the camera than the other car.",
+  "reference": "The car is to the right of the other car and closer to the camera than the other car."
+ },
+ "v408_f00000__scene": {
+  "student": "SCENE: Rainy day on a highway with trees and street signs in the background.\nKEEP: None\nADD: None",
+  "teacher": "SCENE: Rainy day with light traffic on a straight road with trees on the side.\nKEEP: None\nADD: None",
+  "reference": null
+ },
+ "v409_f00000__scene": {
+  "student": "SCENE: A clear day with a few clouds, moderate traffic on a multi-lane road with clear visibility.\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car\nADD: None",
+  "teacher": "SCENE: A clear day with blue skies, light traffic on a wide road with a sun glare on the windshield.\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car\nADD: None",
+  "reference": null
+ },
+ "v409_f00000__relation": {
+  "student": "The car is to the left of the truck and closer to the camera than the truck.",
+  "teacher": "The car is to the left of the truck and closer to the camera than the truck.",
+  "reference": "The car is to the left of the truck and about as far from the camera as the truck."
+ },
+ "v410_f00000__scene": {
+  "student": "SCENE: Nighttime city street with red traffic lights, moderate traffic, and illuminated signs.\nKEEP: T1 car, T2 car, T3 truck, T4 car\nADD: None",
+  "teacher": "SCENE: Nighttime city street intersection with red traffic lights, moderate traffic, clear weather.\nKEEP: T1 car, T2 car, T3 truck\nADD: None",
+  "reference": null
+ },
+ "v410_f00000__relation": {
+  "student": "The car is to the left of the other car and closer to the camera than the other car.",
+  "teacher": "The car is to the left of the other car and closer to the camera than the other car.",
+  "reference": "The car is to the left of the other car and closer to the camera than the other car."
+ },
+ "v411_f00000__scene": {
+  "student": "SCENE: A city street with buildings, trees, and a clear blue sky.\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car, T10 car\nADD: None",
+  "teacher": "SCENE: A city street with a police car and several other cars, under a clear blue sky.\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car, T10 car\nADD: None",
+  "reference": null
+ },
+ "v411_f00000__relation": {
+  "student": "The car is to the left of the truck and closer to the camera than the truck.",
+  "teacher": "The car is to the left of the truck and closer to the camera than the truck.",
+  "reference": "The car is to the left of the truck and closer to the camera than the truck."
+ },
+ "v412_f00000__scene": {
+  "student": "SCENE: Nighttime city street with moderate traffic, illuminated by streetlights and vehicle headlights.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car\n\nADD: None",
+  "teacher": "SCENE: Nighttime city street with moderate traffic, illuminated by streetlights and store signs.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car\n\nADD: None",
+  "reference": null
+ },
+ "v412_f00000__relation": {
+  "student": "The car is to the right of the other car and farther from the camera than the other car.",
+  "teacher": "The car is to the right of the other car and farther from the camera than the other car.",
+  "reference": "The car is to the right of the other car and closer to the camera than the other car."
+ },
+ "v413_f00000__scene": {
+  "student": "SCENE: A busy city street with tall buildings, traffic lights, and various vehicles including buses, cars, and ambulances.\n\nKEEP: T1 truck, T2 bus, T3 car, T4 car, T5 truck, T6 car, T7 car, T8 car, T9 truck\n\nADD: None",
+  "teacher": "SCENE: Busy city street with tall buildings, traffic lights, and vehicles including buses, ambulances, and cars.\nKEEP: T2 bus, T3 car, T4 car, T5 truck, T6 car, T7 car, T8 car, T9 truck\nADD: None",
+  "reference": null
+ },
+ "v413_f00000__relation": {
+  "student": "The bus is to the left of the truck and closer to the camera than the truck.",
+  "teacher": "The bus is to the left of and closer to the camera than the truck.",
+  "reference": "The bus is to the left of the truck and farther from the camera than the truck."
+ },
+ "v414_f00000__scene": {
+  "student": "SCENE: A busy highway with multiple cars and trucks under construction, with a clear blue sky and good lighting.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car\n\nADD: None",
+  "teacher": "SCENE: A busy highway with multiple lanes, construction work on the side, clear sky, and moderate traffic.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car\n\nADD: None",
+  "reference": null
+ },
+ "v414_f00000__relation": {
+  "student": "The car is to the right of the other car and farther from the camera than the other car.",
+  "teacher": "The car is to the right of the other car and farther from the camera than the other car.",
+  "reference": "The car is to the right of the other car and farther from the camera than the other car."
+ },
+ "v415_f00000__scene": {
+  "student": "SCENE: Nighttime city street with parked cars and buildings, illuminated by streetlights.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car, T10 car, T11 car, T12 car, T13 car\n\nADD: None",
+  "teacher": "SCENE: A dark city street at night with parked cars and illuminated streetlights.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car, T10 car, T11 car, T12 car, T13 car\n\nADD: None",
+  "reference": null
+ },
+ "v415_f00000__relation": {
+  "student": "The car is to the right of the other car and farther from the camera than the other car.",
+  "teacher": "The car is to the right of and farther from the camera than the other car.",
+  "reference": "The car is to the right of the other car and about as far from the camera as the other car."
+ },
+ "v416_f00000__scene": {
+  "student": "SCENE: A busy city street with cars, pedestrians, and buildings under a cloudy sky.\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car\nADD: None",
+  "teacher": "SCENE: A busy city street with tall buildings, traffic lights, and pedestrians waiting to cross.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car\n\nADD: None",
+  "reference": null
+ },
+ "v416_f00000__relation": {
+  "student": "The car is to the left of the bicycle and closer to the camera than the bicycle.",
+  "teacher": "The car is to the left of and farther from the camera than the bicycle.",
+  "reference": "The car is to the right of the bicycle and closer to the camera than the bicycle."
+ },
+ "v417_f00000__scene": {
+  "student": "SCENE: A city street with parked cars and buildings, overcast sky, and wet road surface.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car, T10 car, T11 car, T12 car, T13 car, T14 car, T15 car\n\nADD: None",
+  "teacher": "SCENE: A city street with multiple parked cars and buildings on both sides, under a cloudy sky.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car, T10 car, T11 car, T12 car, T13 car, T14 car, T15 car\n\nADD: None",
+  "reference": null
+ },
+ "v417_f00000__relation": {
+  "student": "The car is to the left of the other car and closer to the camera than the other car.",
+  "teacher": "The car is to the left of the other car and closer to the camera than the other car.",
+  "reference": "The car is to the left of the other car and closer to the camera than the other car."
+ },
+ "v418_f00000__scene": {
+  "student": "SCENE: A busy street under an overpass with multiple cars and trucks, including a red jeep, stopped at a red light.\n\nKEEP: T1 car, T2 car, T3 car, T4 truck, T5 truck, T6 car, T7 car, T8 car, T9 car, T10 car\n\nADD: None",
+  "teacher": "SCENE: A busy urban street with multiple cars and trucks, under a bridge with pedestrians walking on the sidewalk.\nKEEP: T1 car, T2 truck, T3 car, T4 truck, T5 truck, T6 car, T7 car, T8 car, T9 car, T10 car\nADD: None",
+  "reference": null
+ },
+ "v418_f00000__relation": {
+  "student": "The car is to the left of the other car and closer to the camera than the other car.",
+  "teacher": "The car is to the left of the other car and closer to the camera than the other car.",
+  "reference": "The car is to the left of the other car and closer to the camera than the other car."
+ },
+ "v419_f00000__scene": {
+  "student": "SCENE: Nighttime city street with trees and buildings in the background, illuminated by streetlights.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car\n\nADD: None",
+  "teacher": "SCENE: Nighttime city street with dim lighting, trees, and buildings in the background.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car\n\nADD: None",
+  "reference": null
+ },
+ "v419_f00000__relation": {
+  "student": "The car is to the right of the other car and farther from the camera than the other car.",
+  "teacher": "The car is to the right of the other car and farther from the camera than the other car.",
+  "reference": "The car is to the right of the other car and about as far from the camera as the other car."
+ },
+ "v420_f00000__scene": {
+  "student": "SCENE: Nighttime city street with parked cars and trucks, illuminated by streetlights.\n\nKEEP: T1 truck, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car\n\nADD: None",
+  "teacher": "SCENE: Nighttime city street with parked cars and a moonlit sky.\nKEEP: T1 truck, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car\nADD: None",
+  "reference": null
+ },
+ "v420_f00000__relation": {
+  "student": "The car is to the right of the other car and farther from the camera than the other car.",
+  "teacher": "The car is to the right of the other car and farther from the camera than the other car.",
+  "reference": "The car is to the right of the other car and closer to the camera than the other car."
+ },
+ "v421_f00000__scene": {
+  "student": "SCENE: Nighttime city street with tall buildings, moderate traffic, and illuminated streetlights.\nKEEP: T1 car, T2 car, T3 car, T4 car\nADD: None",
+  "teacher": "SCENE: Nighttime city street with cars and buildings illuminated by streetlights.\nKEEP: T1 car, T2 car, T3 car, T4 car\nADD: None",
+  "reference": null
+ },
+ "v421_f00000__relation": {
+  "student": "The car is to the left of the other car and closer to the camera than the other car.",
+  "teacher": "The car is to the left of the other car and closer to the camera than the other car.",
+  "reference": "The car is to the right of the other car and closer to the camera than the other car."
+ },
+ "v422_f00000__scene": {
+  "student": "SCENE: Nighttime city street with parked cars and illuminated streetlights.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car\n\nADD: None",
+  "teacher": "SCENE: A dark street at night with parked cars and a few distant lights.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car\n\nADD: None",
+  "reference": null
+ },
+ "v422_f00000__relation": {
+  "student": "The car is to the left of the other car and closer to the camera than the other car.",
+  "teacher": "The car is to the left of the other car and farther from the camera than the other car.",
+  "reference": "The car is to the left of the other car and closer to the camera than the other car."
+ },
+ "v423_f00000__scene": {
+  "student": "SCENE: Nighttime city street with traffic lights, buildings, and wet conditions.\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car\nADD: None",
+  "teacher": "SCENE: Nighttime city street with cars stopped at a red light, buildings in the background, and some pedestrians visible.\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car\nADD: None",
+  "reference": null
+ },
+ "v423_f00000__relation": {
+  "student": "The car is to the left of the other car and closer to the camera than the other car.",
+  "teacher": "The car is to the left of the other car and closer to the camera than the other car.",
+  "reference": "The car is to the left of the other car and closer to the camera than the other car."
+ },
+ "v424_f00000__scene": {
+  "student": "SCENE: A sunny day with clear blue skies, moderate traffic on a city street lined with palm trees.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car, T10 car, T11 car, T12 motorcycle, T13 motorcycle, T14 car, T15 car\n\nADD: None",
+  "teacher": "SCENE: A busy street with palm trees lining both sides, cars parked along the curb, and clear blue skies.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car, T10 car, T11 car, T12 motorcycle, T13 motorcycle, T14 car, T15 car\n\nADD: None",
+  "reference": null
+ },
+ "v424_f00000__relation": {
+  "student": "The car is to the right of the motorcycle and farther from the camera than the motorcycle.",
+  "teacher": "The car is to the right of the motorcycle and farther from the camera than the motorcycle.",
+  "reference": "The car is to the right of the motorcycle and closer to the camera than the motorcycle."
+ },
+ "v425_f00000__scene": {
+  "student": "SCENE: Nighttime driving on a multi-lane highway with moderate traffic, illuminated by streetlights and vehicle headlights.\n\nKEEP: T1 car, T2 car, T3 car, T4 car\n\nADD: None",
+  "teacher": "SCENE: Nighttime city street with moderate traffic, illuminated by streetlights and vehicle headlights.\n\nKEEP: T1 car, T2 car, T3 car, T4 car\n\nADD: None",
+  "reference": null
+ },
+ "v425_f00000__relation": {
+  "student": "The car is to the left of the other car and closer to the camera than the other car.",
+  "teacher": "The car is to the left of and closer to the camera than the other car.",
+  "reference": "The car is to the left of the other car and closer to the camera than the other car."
+ },
+ "v426_f00000__scene": {
+  "student": "SCENE: A clear day with blue skies, moderate traffic on a multi-lane highway.\nKEEP: T1 truck, T2 car\nADD: None",
+  "teacher": "SCENE: A clear day with a wide road and buildings in the background.\nKEEP: T1 truck\nADD: None",
+  "reference": null
+ },
+ "v426_f00000__relation": {
+  "student": "The car is to the left of the other car and closer to the camera than the other car.",
+  "teacher": "The car is to the left of the other car and closer to the camera than the other car.",
+  "reference": "The car is to the left of the other car and farther from the camera than the other car."
+ },
+ "v427_f00000__scene": {
+  "student": "SCENE: A busy city street with multiple cars and a bus under an elevated railway structure, illuminated by streetlights.\n\nKEEP: T1 bus, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car, T10 car\n\nADD: None",
+  "teacher": "SCENE: Busy city street with traffic lights, under an overpass, during the day with clear visibility.\n\nKEEP: T1 bus, T2 car\n\nADD: None",
+  "reference": null
+ },
+ "v427_f00000__relation": {
+  "student": "The bus is to the right of the car and farther from the camera than the car.",
+  "teacher": "The bus is to the right of the car and farther from the camera than the car.",
+  "reference": "The bus is to the right of the car and farther from the camera than the car."
+ },
+ "v428_f00000__scene": {
+  "student": "SCENE: Nighttime driving on a multi-lane highway with moderate traffic, illuminated by streetlights and vehicle headlights.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car\n\nADD: None",
+  "teacher": "SCENE: Nighttime driving on a multi-lane highway with moderate traffic, illuminated by streetlights and vehicle headlights.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car\n\nADD: None",
+  "reference": null
+ },
+ "v428_f00000__relation": {
+  "student": "The car is to the right of the other car and farther from the camera than the other car.",
+  "teacher": "The car is to the right of the other car and farther from the camera than the other car.",
+  "reference": "The car is to the right of the other car and about as far from the camera as the other car."
+ },
+ "v429_f00000__scene": {
+  "student": "SCENE: Nighttime city street with rain, traffic lights, and buildings in the background.\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 truck, T6 bus, T7 car, T8 car\nADD: None",
+  "teacher": "SCENE: Nighttime city street with rain, traffic lights, and tall buildings in the background.\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 truck, T6 bus, T7 car, T8 car\nADD: None",
+  "reference": null
+ },
+ "v429_f00000__relation": {
+  "student": "The car is to the left of the bus and closer to the camera than the bus.",
+  "teacher": "The car is to the right of the bus and farther from the camera than the bus.",
+  "reference": "The car is to the left of the bus and closer to the camera than the bus."
+ },
+ "v430_f00000__scene": {
+  "student": "SCENE: Nighttime city street with green traffic lights, moderate traffic, clear weather, and adequate lighting.\nKEEP: T1 car, T2 car, T3 car, T4 bus, T5 truck\nADD: None",
+  "teacher": "SCENE: Nighttime city intersection with green lights, moderate traffic, clear weather.\nKEEP: T1 car, T2 car, T3 car, T4 bus, T5 truck\nADD: None",
+  "reference": null
+ },
+ "v430_f00000__relation": {
+  "student": "The car is to the right of the other car and farther from the camera than the other car.",
+  "teacher": "The car is to the right of the other car and farther from the camera than the other car.",
+  "reference": "The car is to the right of the other car and closer to the camera than the other car."
+ },
+ "v431_f00000__scene": {
+  "student": "SCENE: Nighttime city street with moderate traffic, wet road surface due to recent rain, illuminated by streetlights.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 bus\n\nADD: None",
+  "teacher": "SCENE: Nighttime city street with moderate traffic, illuminated by streetlights and vehicle headlights.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 bus, T6 car\n\nADD: None",
+  "reference": null
+ },
+ "v431_f00000__relation": {
+  "student": "The car is to the left of the truck and closer to the camera than the truck.",
+  "teacher": "The car is to the left of the truck and closer to the camera than the truck.",
+  "reference": "The car is to the left of the truck and closer to the camera than the truck."
+ },
+ "v432_f00000__scene": {
+  "student": "SCENE: A busy street with multiple buses and trucks, under a clear sky with some clouds.\n\nKEEP: T1 bus, T2 truck, T3 bus, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car, T10 car\n\nADD: None",
+  "teacher": "SCENE: Two school buses and several cars on a city street with buildings in the background, clear sky, and good lighting.\n\nKEEP: T1 bus, T2 truck, T3 bus, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car, T10 car\n\nADD: None",
+  "reference": null
+ },
+ "v432_f00000__relation": {
+  "student": "The bus is to the right of and farther from the car.",
+  "teacher": "The bus is to the right of the car and farther from the camera than the car.",
+  "reference": "The bus is to the right of the car and closer to the camera than the car."
+ },
+ "v433_f00000__scene": {
+  "student": "SCENE: Nighttime city street with moderate traffic, illuminated by streetlights and vehicle headlights.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 truck, T7 car, T8 car\n\nADD: None",
+  "teacher": "SCENE: Nighttime street scene with moonlight, parked cars, and illuminated storefronts.\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 truck, T7 car, T8 car\nADD: None",
+  "reference": null
+ },
+ "v433_f00000__relation": {
+  "student": "The car is to the right of the other car and farther from the camera than the other car.",
+  "teacher": "The car is to the right of the other car and farther from the camera than the other car.",
+  "reference": "The car is to the right of the other car and closer to the camera than the other car."
+ },
+ "v434_f00000__scene": {
+  "student": "SCENE: Nighttime city street with green traffic lights, wet road surface, and illuminated storefronts.\nKEEP: T1 car, T2 car, T3 car, T4 car\nADD: None",
+  "teacher": "SCENE: Nighttime city street with traffic lights and illuminated signs.\nKEEP: T1 car, T2 car, T3 car, T4 car\nADD: None",
+  "reference": null
+ },
+ "v434_f00000__relation": {
+  "student": "The car is to the right of the other car and farther from the camera than the other car.",
+  "teacher": "The car is to the right of the other car and farther from the camera than the other car.",
+  "reference": "The car is to the right of the other car and farther from the camera than the other car."
+ },
+ "v435_f00000__scene": {
+  "student": "SCENE: A busy city street with multiple vehicles, including trucks and cars, under clear skies.\n\nKEEP: T1 truck, T2 truck, T3 car, T4 truck, T5 car, T6 car, T7 truck, T8 car\n\nADD: None",
+  "teacher": "SCENE: A city street with cars and trucks, trees and buildings in the background, clear weather and good lighting.\n\nKEEP: T1 truck, T2 truck, T3 car, T4 truck, T5 car, T6 car, T7 truck, T8 car\n\nADD: None",
+  "reference": null
+ },
+ "v435_f00000__relation": {
+  "student": "The car is to the right of the truck and farther from the camera than the truck.",
+  "teacher": "The car is to the right of the truck and closer to the camera than the truck.",
+  "reference": "The car is to the right of the truck and closer to the camera than the truck."
+ },
+ "v436_f00000__scene": {
+  "student": "SCENE: A busy city street with tall buildings, pedestrians, and various vehicles including cars and trucks.\n\nKEEP: T1 car, T2 truck, T3 car, T4 car, T5 car, T6 car\n\nADD: None",
+  "teacher": "SCENE: A busy city street with tall buildings, pedestrians, and various vehicles including cars and trucks.\nKEEP: T2 truck, T4 car, T5 car, T6 car\nADD: None",
+  "reference": null
+ },
+ "v436_f00000__relation": {
+  "student": "The truck is to the left of and closer to the camera than the car.",
+  "teacher": "The truck is to the left of and closer to the camera than the car.",
+  "reference": "The truck is to the left of the car and about as far from the camera as the car."
+ },
+ "v437_f00000__scene": {
+  "student": "SCENE: A busy city street with cars, trucks, and pedestrians under a partly cloudy sky.\nKEEP: T1 car, T2 car, T3 car, T4 truck, T5 bus, T6 car, T7 car\nADD: None",
+  "teacher": "SCENE: A busy city street with cars, trucks, and buses moving under a partly cloudy sky.\nKEEP: T1 car, T2 car, T3 car, T4 truck, T5 bus, T6 car, T7 car\nADD: None",
+  "reference": null
+ },
+ "v437_f00000__relation": {
+  "student": "The truck is to the right of the car and farther from the camera than the car.",
+  "teacher": "The truck is to the right of the car and farther from the camera than the car.",
+  "reference": "The truck is to the right of the car and about as far from the camera as the car."
+ },
+ "v438_f00000__scene": {
+  "student": "SCENE: A busy city street with multiple cars, a van, and a bicycle, under an overcast sky.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 bicycle, T6 bus, T7 car, T8 truck\n\nADD: None",
+  "teacher": "SCENE: A busy city street with cars parked along the sides, pedestrians walking, and a mix of buildings in the background.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 bicycle, T6 bus, T7 car, T8 truck\n\nADD: None",
+  "reference": null
+ },
+ "v438_f00000__relation": {
+  "student": "The car is to the right of the bicycle and farther from the camera than the bicycle.",
+  "teacher": "The car is to the right of the bicycle and farther from the camera than the bicycle.",
+  "reference": "The car is to the right of the bicycle and closer to the camera than the bicycle."
+ },
+ "v439_f00000__scene": {
+  "student": "SCENE: Nighttime driving on a wet street with moderate traffic and illuminated by streetlights.\nKEEP: T1 car\nADD: None",
+  "teacher": "SCENE: Nighttime city street with rain, traffic lights, and buildings.\nKEEP: T1 car\nADD: None",
+  "reference": null
+ },
+ "v439_f00000__relation": {
+  "student": "The car is to the right of the other car and farther from the camera than the other car.",
+  "teacher": "The car is to the right of the other car and farther from the camera than the other car.",
+  "reference": "The car is to the right of the other car and about as far from the camera as the other car."
+ },
+ "v440_f00000__scene": {
+  "student": "SCENE: Nighttime city street with limited visibility, moonlight, and construction barriers.\nKEEP: T1 car, T2 car, T3 truck\nADD: None",
+  "teacher": "SCENE: Nighttime urban street with limited lighting, traffic signals, and construction cones.\nKEEP: T1 car, T2 car\nADD: None",
+  "reference": null
+ },
+ "v440_f00000__relation": {
+  "student": "The car is to the right of the other car and farther from the camera than the other car.",
+  "teacher": "The car is to the right of the other car and farther from the camera than the other car.",
+  "reference": "The car is to the right of the other car and closer to the camera than the other car."
+ },
+ "v441_f00000__scene": {
+  "student": "SCENE: Nighttime driving on a highway with limited street lighting.\nKEEP: T1 car\nADD: None",
+  "teacher": "SCENE: Nighttime driving on a highway with limited street lighting.\nKEEP: T1 car\nADD: None",
+  "reference": null
+ },
+ "v441_f00000__relation": {
+  "student": "The car is to the right of the other car and farther from the camera than the other car.",
+  "teacher": "The car is in line with the other car and closer to the camera than the other car.",
+  "reference": "The car is to the right of the other car and closer to the camera than the other car."
+ },
+ "v442_f00000__scene": {
+  "student": "SCENE: Nighttime driving with rain, illuminated by streetlights and vehicle headlights.\nKEEP: T1 car\nADD: None",
+  "teacher": "SCENE: Nighttime driving with green traffic lights and parked cars on the side of the road.\nKEEP: T1 car\nADD: None",
+  "reference": null
+ },
+ "v442_f00000__relation": {
+  "student": "The car is to the right of the truck and farther from the camera than the truck.",
+  "teacher": "The car is to the right of the truck and farther from the camera than the truck.",
+  "reference": "The car is to the right of the truck and closer to the camera than the truck."
+ },
+ "v443_f00000__scene": {
+  "student": "SCENE: A busy highway with multiple lanes, clear blue sky, and moderate traffic.\n\nKEEP: T1 car, T2 car, T3 car, T4 truck, T5 car, T6 car, T7 car, T8 car, T9 car, T10 car, T11 car, T12 car, T13 car\n\nADD: None",
+  "teacher": "SCENE: A multi-lane highway with a bridge overhead, clear blue sky, and bare trees lining the sides.\n\nKEEP: T1 car, T2 car, T3 car, T4 truck, T5 car, T6 car, T7 car, T8 car, T9 car, T10 car, T11 car, T12 car, T13 car\n\nADD: None",
+  "reference": null
+ },
+ "v443_f00000__relation": {
+  "student": "The car is to the right of the truck and farther from the camera than the truck.",
+  "teacher": "The car is to the right of the truck and closer to the camera than the truck.",
+  "reference": "The car is to the right of the truck and closer to the camera than the truck."
+ },
+ "v444_f00000__scene": {
+  "student": "SCENE: A quiet residential street at dusk with trees and houses lining the sides, clear skies, and some snow on the ground.\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car\nADD: None",
+  "teacher": "SCENE: A quiet residential street at dusk with a few cars and trees without leaves.\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car\n\nADD: None",
+  "reference": null
+ },
+ "v444_f00000__relation": {
+  "student": "The car is to the left of the other car and closer to the camera than the other car.",
+  "teacher": "The car is to the left of the other car and closer to the camera than the other car.",
+  "reference": "The car is to the left of the other car and closer to the camera than the other car."
+ },
+ "v445_f00000__scene": {
+  "student": "SCENE: A busy highway with multiple cars driving under a clear blue sky.\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car, T10 car, T11 car, T12 car, T13 car\nADD: None",
+  "teacher": "SCENE: A busy highway with multiple cars driving under a clear blue sky.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car, T10 car, T11 car, T12 car, T13 car\n\nADD: None",
+  "reference": null
+ },
+ "v445_f00000__relation": {
+  "student": "The car is to the left of the other car and closer to the camera than the other car.",
+  "teacher": "The car is to the left of the other car and closer to the camera than the other car.",
+  "reference": "The car is to the left of the other car and closer to the camera than the other car."
+ },
+ "v446_f00000__scene": {
+  "student": "SCENE: A busy highway with multiple cars and trucks under a bridge, clear blue sky, and good lighting.\nKEEP: T1 car, T2 car, T3 truck, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car\nADD: None",
+  "teacher": "SCENE: A busy road with moderate traffic under a stone bridge, clear blue sky, bright sunlight.\nKEEP: T1 car, T2 car, T3 truck, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car\nADD: None",
+  "reference": null
+ },
+ "v446_f00000__relation": {
+  "student": "The car is to the left of the truck and closer to the camera than the truck.",
+  "teacher": "The car is to the left of the truck and closer to the camera than the truck.",
+  "reference": "The car is to the left of the truck and closer to the camera than the truck."
+ },
+ "v447_f00000__scene": {
+  "student": "SCENE: A busy intersection with multiple cars and trucks at dusk, with traffic lights showing green.\n\nKEEP: T1 car, T2 car, T3 truck, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car, T10 car, T11 car\n\nADD: None",
+  "teacher": "SCENE: A busy intersection at dusk with multiple vehicles and traffic lights.\n\nKEEP: T1 car, T2 car, T3 truck, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car, T10 car, T11 car\n\nADD: None",
+  "reference": null
+ },
+ "v447_f00000__relation": {
+  "student": "The car is to the left of the bus and closer to the camera than the bus.",
+  "teacher": "The car is to the right of and about as far from the camera as the bus.",
+  "reference": "The car is in line with the bus and closer to the camera than the bus."
+ },
+ "v448_f00000__scene": {
+  "student": "SCENE: Nighttime city street with moderate traffic, illuminated by streetlights and vehicle headlights.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car\n\nADD: None",
+  "teacher": "SCENE: Nighttime city street with moderate traffic, illuminated by streetlights and vehicle headlights.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car\n\nADD: None",
+  "reference": null
+ },
+ "v448_f00000__relation": {
+  "student": "The car is to the right of the other car and farther from the camera than the other car.",
+  "teacher": "The car is to the right of the other car and farther from the camera than the other car.",
+  "reference": "The car is to the right of the other car and about as far from the camera as the other car."
+ },
+ "v449_f00000__scene": {
+  "student": "SCENE: Nighttime city street with limited traffic, illuminated by streetlights and vehicle headlights.\nKEEP: T1 car\nADD: None",
+  "teacher": "SCENE: Nighttime city street with dim streetlights and a few distant vehicles.\nKEEP: T1 car\nADD: None",
+  "reference": null
+ },
+ "v449_f00000__relation": {
+  "student": "The car is to the left of the other car and closer to the camera than the other car.",
+  "teacher": "The car is to the left of the other car and farther from the camera than the other car.",
+  "reference": "The car is to the left of the other car and closer to the camera than the other car."
+ },
+ "v450_f00000__scene": {
+  "student": "SCENE: A sunny day with snow on the ground, cars parked along the street, and a clear sky.\n\nKEEP: T1 car, T2 car, T3 truck, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car, T10 truck, T11 car, T12 car\n\nADD: None",
+  "teacher": "SCENE: A snowy street with parked cars and buildings under a clear blue sky.\nKEEP: T1 car, T2 car, T3 truck, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car, T10 truck, T11 car, T12 car\nADD: None",
+  "reference": null
+ },
+ "v450_f00000__relation": {
+  "student": "The car is to the right of the truck and farther from the camera than the truck.",
+  "teacher": "The car is to the right of the truck and farther from the camera than the truck.",
+  "reference": "The car is to the right of the truck and closer to the camera than the truck."
+ },
+ "v451_f00000__scene": {
+  "student": "SCENE: A clear day with moderate traffic on a multi-lane highway with overpasses and buildings in the background.\nKEEP: None\nADD: None",
+  "teacher": "SCENE: A clear day with a wide road and buildings in the background.\nKEEP: None\nADD: None",
+  "reference": null
+ },
+ "v451_f00000__relation": {
+  "student": "The car is to the left of the truck and closer to the camera than the truck.",
+  "teacher": "The car is in line with the truck and closer to the camera than the truck.",
+  "reference": "The car is to the left of the truck and closer to the camera than the truck."
+ },
+ "v452_f00000__scene": {
+  "student": "SCENE: Nighttime city street with moderate traffic, illuminated by streetlights and vehicle headlights.\n\nKEEP: T1 car, T2 car, T3 car, T4 car\n\nADD: None",
+  "teacher": "SCENE: Nighttime city street with traffic lights, moderate traffic, clear weather.\nKEEP: T1 car, T2 car, T3 car, T4 car\nADD: None",
+  "reference": null
+ },
+ "v452_f00000__relation": {
+  "student": "The car is to the right of the motorcycle and farther from the camera than the motorcycle.",
+  "teacher": "The car is to the right of the motorcycle and farther from the camera than the motorcycle.",
+  "reference": "The car is to the right of the motorcycle and closer to the camera than the motorcycle."
+ },
+ "v453_f00000__scene": {
+  "student": "SCENE: A city street at dusk with buildings, trees, and a few cars and trucks parked along the side.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 truck, T6 truck\n\nADD: None",
+  "teacher": "SCENE: A city street at dusk with buildings, trees, and a food truck parked on the left.\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 truck, T6 truck\nADD: None",
+  "reference": null
+ },
+ "v453_f00000__relation": {
+  "student": "The car is to the left of the other car and closer to the camera than the other car.",
+  "teacher": "The car is to the left of the other car and closer to the camera than the other car.",
+  "reference": "The car is to the left of the other car and closer to the camera than the other car."
+ },
+ "v454_f00000__scene": {
+  "student": "SCENE: A quiet street at dusk with cars parked along both sides, illuminated by streetlights.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car, T10 car, T11 car, T12 car, T13 car, T14 car, T15 car\n\nADD: None",
+  "teacher": "SCENE: A quiet street at dusk with parked cars and a school zone sign.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car, T10 car, T11 car, T12 car, T13 car, T14 car, T15 car\n\nADD: None",
+  "reference": null
+ },
+ "v454_f00000__relation": {
+  "student": "The car is to the left of the truck and closer to the camera than the truck.",
+  "teacher": "The car is to the left of the truck and closer to the camera than the truck.",
+  "reference": "The car is to the left of the truck and closer to the camera than the truck."
+ },
+ "v455_f00000__scene": {
+  "student": "SCENE: A busy city street at dusk with cars, trucks, and buses moving in both directions.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car, T9 truck, T10 bus, T11 car\n\nADD: None",
+  "teacher": "SCENE: A busy city street with cars and trucks, illuminated by streetlights and building lights, with trees lining the street.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car, T9 truck, T10 bus\n\nADD: None",
+  "reference": null
+ },
+ "v455_f00000__relation": {
+  "student": "The car is to the left of the truck and closer to the camera than the truck.",
+  "teacher": "The car is to the left of the truck and closer to the camera than the truck.",
+  "reference": "The car is to the left of the truck and closer to the camera than the truck."
+ },
+ "v456_f00000__scene": {
+  "student": "SCENE: Nighttime city street intersection with green traffic lights, illuminated buildings, and pedestrians.\nKEEP: T1 car, T2 bicycle\nADD: None",
+  "teacher": "SCENE: Nighttime city street with traffic lights, buildings, and pedestrians.\nKEEP: T1 car\nADD: None",
+  "reference": null
+ },
+ "v456_f00000__relation": {
+  "student": "The bicycle is to the right of the car and farther from the camera than the car.",
+  "teacher": "The bicycle is to the right of and farther from the camera than the car.",
+  "reference": "The bicycle is to the right of the car and closer to the camera than the car."
+ },
+ "v457_f00000__scene": {
+  "student": "SCENE: A city highway with multiple cars driving under a cloudy sky.\nKEEP: T1 car, T2 car, T3 car\nADD: None",
+  "teacher": "SCENE: A city highway with multiple lanes, surrounded by buildings and trees, under an overcast sky.\nKEEP: T1 car, T2 car, T3 car\nADD: None",
+  "reference": null
+ },
+ "v457_f00000__relation": {
+  "student": "The car is to the left of the other car and closer to the camera than the other car.",
+  "teacher": "The car is to the left of the other car and closer to the camera than the other car.",
+  "reference": "The car is to the left of the other car and closer to the camera than the other car."
+ },
+ "v458_f00000__scene": {
+  "student": "SCENE: A sunny day with clear blue skies, cars parked along the street, and trees lining the sidewalk.\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 truck, T6 truck, T7 car, T8 truck\nADD: None",
+  "teacher": "SCENE: A sunny day with clear blue skies, cars parked along the street, and some construction barriers.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 truck, T6 truck, T7 car, T8 truck\n\nADD: None",
+  "reference": null
+ },
+ "v458_f00000__relation": {
+  "student": "The car is to the right of the truck and farther from the camera than the truck.",
+  "teacher": "The car is to the right of the truck and farther from the camera than the truck.",
+  "reference": "The car is to the right of the truck and closer to the camera than the truck."
+ },
+ "v459_f00000__scene": {
+  "student": "SCENE: A clear day with cars driving on a two-lane road with trees lining both sides.\nKEEP: T1 car, T2 car, T3 car, T4 car\nADD: None",
+  "teacher": "SCENE: A sunny day with clear blue skies, moderate traffic on a tree-lined street with a slight curve ahead.\nKEEP: T1 car, T2 car, T3 car, T4 car\nADD: None",
+  "reference": null
+ },
+ "v459_f00000__relation": {
+  "student": "The car is to the left of the other car and closer to the camera than the other car.",
+  "teacher": "The car is to the left of the other car and closer to the camera than the other car.",
+  "reference": "The car is to the left of the other car and about as far from the camera as the other car."
+ },
+ "v460_f00000__scene": {
+  "student": "SCENE: A busy urban tunnel with multiple cars driving in both directions, illuminated by overhead lights.\n\nKEEP: T1 car, T2 car, T3 car, T4 car\n\nADD: None",
+  "teacher": "SCENE: A car is driving through a tunnel with cars on both sides, illuminated by artificial lights.\n\nKEEP: T1 car, T2 car, T3 car, T4 car\n\nADD: None",
+  "reference": null
+ },
+ "v460_f00000__relation": {
+  "student": "The car is to the right of the other car and farther from the camera than the other car.",
+  "teacher": "The car is to the right of the other car and farther from the camera than the other car.",
+  "reference": "The car is to the right of the other car and closer to the camera than the other car."
+ },
+ "v461_f00000__scene": {
+  "student": "SCENE: A city street with cars and a bus, clear blue sky, bright sunlight.\nKEEP: T1 car, T2 bus, T3 car, T4 car, T5 car\nADD: None",
+  "teacher": "SCENE: A city street with cars and a bus driving under a clear sky.\nKEEP: T1 car, T2 bus, T3 car, T4 car, T5 car\nADD: None",
+  "reference": null
+ },
+ "v461_f00000__relation": {
+  "student": "The bus is to the right of the car and farther from the camera than the car.",
+  "teacher": "The bus is to the right of the car and farther from the camera than the car.",
+  "reference": "The bus is to the right of the car and about as far from the camera as the car."
+ },
+ "v462_f00000__scene": {
+  "student": "SCENE: Rainy day in an urban area with cars driving on a wet road.\nKEEP: T1 car, T2 car, T3 car\nADD: None",
+  "teacher": "SCENE: A rainy day with wet roads, cars parked along the street, and pedestrians walking.\n\nKEEP: T1 car\n\nADD: None",
+  "reference": null
+ },
+ "v462_f00000__relation": {
+  "student": "The car is to the left of the motorcycle and closer to the camera than the motorcycle.",
+  "teacher": "The car is to the left of the motorcycle and farther from the camera than the motorcycle.",
+  "reference": "The car is to the left of the motorcycle and closer to the camera than the motorcycle."
+ },
+ "v463_f00000__scene": {
+  "student": "SCENE: A city street with parked cars and a man standing next to a van. The sky is overcast, and there is some snow on the ground.\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 truck, T6 car, T7 car, T8 car, T9 car\nADD: None",
+  "teacher": "SCENE: A city street with parked cars and a van, with some buildings and trees in the background.\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 truck, T6 car, T7 car, T8 car, T9 car\nADD: None",
+  "reference": null
+ },
+ "v463_f00000__relation": {
+  "student": "The car is to the right of the truck and farther from the camera than the truck.",
+  "teacher": "The car is to the right of the truck and farther from the camera than the truck.",
+  "reference": "The car is to the right of the truck and closer to the camera than the truck."
+ },
+ "v464_f00000__scene": {
+  "student": "SCENE: A busy highway with multiple cars and a cloudy sky.\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car\nADD: None",
+  "teacher": "SCENE: A multi-lane highway with clear road markings, overcast sky, and moderate traffic.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car\n\nADD: None",
+  "reference": null
+ },
+ "v464_f00000__relation": {
+  "student": "The car is to the right of the other car and farther from the camera than the other car.",
+  "teacher": "The car is in line with the other car and closer to the camera than the other car.",
+  "reference": "The car is to the right of the other car and closer to the camera than the other car."
+ },
+ "v465_f00000__scene": {
+  "student": "SCENE: A busy urban street with cars parked along both sides, overcast sky, and moderate traffic.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car, T10 car, T11 bus, T12 truck\n\nADD: None",
+  "teacher": "SCENE: A busy urban street with cars parked along the sides, a water tower in the background, and overcast sky.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car, T10 car, T11 bus, T12 truck\n\nADD: None",
+  "reference": null
+ },
+ "v465_f00000__relation": {
+  "student": "The car is to the left of the bus and closer to the camera than the bus.",
+  "teacher": "The car is to the left of and about as far from the camera as the bus.",
+  "reference": "The car is to the right of the bus and closer to the camera than the bus."
+ },
+ "v466_f00000__scene": {
+  "student": "SCENE: A snowy street with a truck and a car parked, under a clear blue sky.\nKEEP: T1 car, T2 car\nADD: None",
+  "teacher": "SCENE: A snowy street with a produce delivery truck and parked cars, under a clear blue sky.\nKEEP: T1 truck, T2 car\nADD: None",
+  "reference": null
+ },
+ "v466_f00000__relation": {
+  "student": "The truck is to the left of the car and closer to the camera than the car.",
+  "teacher": "The truck is to the left of and about as far from the camera as the car.",
+  "reference": "The truck is to the left of the car and about as far from the camera as the car."
+ },
+ "v467_f00000__scene": {
+  "student": "SCENE: A clear day with light snow on the ground, cars and trucks driving on a multi-lane highway.\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 truck, T6 car, T7 car, T8 car\nADD: None",
+  "teacher": "SCENE: A clear day with blue skies, light snow on the ground, and a few buildings in the background.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 truck, T6 car, T7 car, T8 car\n\nADD: None",
+  "reference": null
+ },
+ "v467_f00000__relation": {
+  "student": "The car is to the left of the other car and closer to the camera than the other car.",
+  "teacher": "The car is to the left of the other car and closer to the camera than the other car.",
+  "reference": "The car is to the left of the other car and about as far from the camera as the other car."
+ },
+ "v468_f00000__scene": {
+  "student": "SCENE: A sunny day with snow on the ground, parked cars along the street, and a clear blue sky.\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car, T10 truck, T11 car, T12 car\nADD: None",
+  "teacher": "SCENE: A residential street with parked cars and snow on the side, under a clear blue sky.\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car, T10 truck, T11 car, T12 car\nADD: None",
+  "reference": null
+ },
+ "v468_f00000__relation": {
+  "student": "The car is to the right of the other car and farther from the camera than the other car.",
+  "teacher": "The car is to the right of and farther from the camera than the other car.",
+  "reference": "The car is to the right of the other car and about as far from the camera as the other car."
+ },
+ "v469_f00000__scene": {
+  "student": "SCENE: A city street with buildings, cars parked along the side, and a pedestrian crossing sign.\nKEEP: T1 car, T2 car, T3 car, T4 car\nADD: None",
+  "teacher": "SCENE: A city street with multiple cars, a recycling sign, and some pedestrians under a bridge.\nKEEP: T1 car, T2 car, T3 car, T4 car\nADD: None",
+  "reference": null
+ },
+ "v469_f00000__relation": {
+  "student": "The car is to the left of the other car and closer to the camera than the other car.",
+  "teacher": "The car is to the left of the other car and closer to the camera than the other car.",
+  "reference": "The car is to the left of the other car and closer to the camera than the other car."
+ },
+ "v470_f00000__scene": {
+  "student": "SCENE: Nighttime city street with heavy traffic, wet road surface, and illuminated signs.\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car, T10 car, T11 car\nADD: None",
+  "teacher": "SCENE: Nighttime city street with heavy traffic, rain, and illuminated signs.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car, T10 car, T11 car\n\nADD: None",
+  "reference": null
+ },
+ "v470_f00000__relation": {
+  "student": "The car is to the right of the truck and farther from the camera than the truck.",
+  "teacher": "The car is to the right of the truck and farther from the camera than the truck.",
+  "reference": "The car is to the right of the truck and closer to the camera than the truck."
+ },
+ "v471_f00000__scene": {
+  "student": "SCENE: Nighttime city street with moderate traffic, wet conditions, and illuminated buildings.\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car\nADD: None",
+  "teacher": "SCENE: Nighttime city street with heavy traffic, pedestrians, and buildings.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car\n\nADD: None",
+  "reference": null
+ },
+ "v471_f00000__relation": {
+  "student": "The car is to the right of the other car and farther from the camera than the other car.",
+  "teacher": "The car is to the right of the other car and farther from the camera than the other car.",
+  "reference": "The car is to the right of the other car and closer to the camera than the other car."
+ },
+ "v472_f00000__scene": {
+  "student": "SCENE: Nighttime driving on a multi-lane highway with moderate traffic, illuminated by streetlights and vehicle headlights.\n\nKEEP: None\n\nADD: None",
+  "teacher": "SCENE: Nighttime driving on a highway with streetlights and emergency vehicle lights visible.\nKEEP: None\n\nADD: None",
+  "reference": null
+ },
+ "v472_f00000__relation": {
+  "student": "The car is to the right of the other car and farther from the camera than the other car.",
+  "teacher": "The car is to the right of the other car and farther from the camera than the other car.",
+  "reference": "The car is to the right of the other car and closer to the camera than the other car."
+ },
+ "v473_f00000__scene": {
+  "student": "SCENE: Nighttime city street intersection with red traffic lights, wet road surface, and illuminated storefronts.\nKEEP: T1 car, T2 car, T3 car, T4 car\nADD: None",
+  "teacher": "SCENE: Nighttime city street with rain, traffic lights, and illuminated storefronts.\nKEEP: T1 car, T2 car, T3 car, T4 car\nADD: None",
+  "reference": null
+ },
+ "v473_f00000__relation": {
+  "student": "The car is to the left of the other car and closer to the camera than the other car.",
+  "teacher": "The car is to the left of the other car and closer to the camera than the other car.",
+  "reference": "The car is to the left of the other car and about as far from the camera as the other car."
+ },
+ "v474_f00000__scene": {
+  "student": "SCENE: A busy highway with multiple cars and a bridge in the background, overcast sky, and moderate traffic.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car\n\nADD: None",
+  "teacher": "SCENE: A busy highway with multiple cars and a construction site in the background, overcast sky, and wet road conditions.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car\n\nADD: None",
+  "reference": null
+ },
+ "v474_f00000__relation": {
+  "student": "The car is to the right of the truck and farther from the camera than the truck.",
+  "teacher": "The car is to the right of the truck and closer to the camera than the truck.",
+  "reference": "The car is to the right of the truck and closer to the camera than the truck."
+ },
+ "v475_f00000__scene": {
+  "student": "SCENE: A busy city street with multiple cars at an intersection under a clear sky.\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car\nADD: None",
+  "teacher": "SCENE: A busy urban street with multiple cars at a green traffic light, surrounded by buildings and trees under a clear sky.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car\n\nADD: None",
+  "reference": null
+ },
+ "v475_f00000__relation": {
+  "student": "The car is to the right of the other car and farther from the camera than the other car.",
+  "teacher": "The car is to the right of the other car and farther from the camera than the other car.",
+  "reference": "The car is to the right of the other car and about as far from the camera as the other car."
+ },
+ "v476_f00000__scene": {
+  "student": "SCENE: A quiet residential street with trees lining both sides, overcast sky, and moderate traffic.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 truck\n\nADD: None",
+  "teacher": "SCENE: A two-lane road with light traffic, surrounded by trees and houses, under a cloudy sky.\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 truck\n\nADD: None",
+  "reference": null
+ },
+ "v476_f00000__relation": {
+  "student": "The car is to the right of the other car and farther from the camera than the other car.",
+  "teacher": "The car is to the right of the other car and farther from the camera than the other car.",
+  "reference": "The car is to the left of the other car and about as far from the camera as the other car."
+ },
+ "v477_f00000__scene": {
+  "student": "SCENE: A busy city street with multiple cars and a green traffic light, under a cloudy sky.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car, T10 car, T11 car, T12 car, T13 truck\n\nADD: None",
+  "teacher": "SCENE: A busy city street intersection with multiple vehicles, pedestrians, and buildings under an overcast sky.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car, T10 car, T11 car, T12 car, T13 truck\n\nADD: None",
+  "reference": null
+ },
+ "v477_f00000__relation": {
+  "student": "The car is to the left of the bus and closer to the camera than the bus.",
+  "teacher": "The car is to the right of the bus and farther from the camera than the bus.",
+  "reference": "The car is to the right of the bus and closer to the camera than the bus."
+ },
+ "v478_f00000__scene": {
+  "student": "SCENE: A multi-lane highway with trees and a bridge in the background, overcast sky, and moderate traffic.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car\n\nADD: None",
+  "teacher": "SCENE: A foggy day with light traffic on a multi-lane highway surrounded by trees.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car\n\nADD: None",
+  "reference": null
+ },
+ "v478_f00000__relation": {
+  "student": "The car is to the right of the other car and farther from the camera than the other car.",
+  "teacher": "The car is to the right of the other car and farther from the camera than the other car.",
+  "reference": "The car is to the right of the other car and closer to the camera than the other car."
+ },
+ "v479_f00000__scene": {
+  "student": "SCENE: A busy highway with multiple cars and trucks, under a partly cloudy sky.\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 truck\nADD: None",
+  "teacher": "SCENE: A busy highway with multiple cars and a truck under a clear blue sky.\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 truck\nADD: None",
+  "reference": null
+ },
+ "v479_f00000__relation": {
+  "student": "The car is to the right of the other car and farther from the camera than the other car.",
+  "teacher": "The car is to the right of the other car and farther from the camera than the other car.",
+  "reference": "The car is to the right of the other car and closer to the camera than the other car."
+ },
+ "v480_f00000__scene": {
+  "student": "SCENE: A busy city street with tall buildings, traffic lights, and various vehicles including cars and taxis.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car, T10 car, T11 car\n\nADD: None",
+  "teacher": "SCENE: A busy city street with tall buildings, clear skies, and moderate traffic.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car, T10 car, T11 car\n\nADD: None",
+  "reference": null
+ },
+ "v480_f00000__relation": {
+  "student": "The car is to the left of the other car and closer to the camera than the other car.",
+  "teacher": "The car is to the left of the other car and closer to the camera than the other car.",
+  "reference": "The car is to the left of the other car and farther from the camera than the other car."
+ },
+ "v481_f00000__scene": {
+  "student": "SCENE: Nighttime city street with traffic lights, buildings, and illuminated signs.\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 truck\nADD: None",
+  "teacher": "SCENE: Nighttime city street with traffic lights, buildings, and various vehicles including taxis and trucks.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 truck\n\nADD: None",
+  "reference": null
+ },
+ "v481_f00000__relation": {
+  "student": "The car is to the left of the other car and closer to the camera than the other car.",
+  "teacher": "The car is to the left of the other car and closer to the camera than the other car.",
+  "reference": "The car is to the left of the other car and about as far from the camera as the other car."
+ },
+ "v482_f00000__scene": {
+  "student": "SCENE: Nighttime city street with illuminated buildings and advertisements, moderate traffic, clear weather.\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car\nADD: None",
+  "teacher": "SCENE: Nighttime city street with illuminated buildings and murals, light snowfall, few pedestrians and vehicles.\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car\nADD: None",
+  "reference": null
+ },
+ "v482_f00000__relation": {
+  "student": "The car is to the right of the other car and farther from the camera than the other car.",
+  "teacher": "The car is to the right of the other car and farther from the camera than the other car.",
+  "reference": "The car is to the right of the other car and about as far from the camera as the other car."
+ },
+ "v483_f00000__scene": {
+  "student": "SCENE: Nighttime city street with moderate traffic, illuminated by streetlights and billboards.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 truck\n\nADD: None",
+  "teacher": "SCENE: Nighttime city street with moderate traffic, illuminated by streetlights and store signs.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 truck, T7 car\n\nADD: None",
+  "reference": null
+ },
+ "v483_f00000__relation": {
+  "student": "The car is to the left of the other car and closer to the camera than the other car.",
+  "teacher": "The car is to the left of the other car and closer to the camera than the other car.",
+  "reference": "The car is to the left of the other car and closer to the camera than the other car."
+ },
+ "v484_f00000__scene": {
+  "student": "SCENE: A busy street intersection with cars and pedestrians under clear blue skies.\nKEEP: T1 car, T2 motorcycle, T3 car, T4 car, T5 car, T6 car\nADD: None",
+  "teacher": "SCENE: A busy street intersection with cars, pedestrians, and a motorcycle under a clear blue sky.\nKEEP: T1 car, T2 motorcycle, T3 car, T4 car, T5 car, T6 car\nADD: None",
+  "reference": null
+ },
+ "v484_f00000__relation": {
+  "student": "The bicycle is to the right of the car and farther from the camera than the car.",
+  "teacher": "The bicycle is to the right of and farther from the camera than the car.",
+  "reference": "The bicycle is to the right of the car and closer to the camera than the car."
+ },
+ "v485_f00000__scene": {
+  "student": "SCENE: A rainy day with overcast sky, wet road, and parked cars along the street.\n\nKEEP: T1 car, T2 car, T3 car, T4 truck, T5 car, T6 car, T7 car\n\nADD: None",
+  "teacher": "SCENE: A rainy street with parked cars and residential buildings in the background.\nKEEP: T1 car, T2 car, T3 car, T4 truck, T5 car, T6 car, T7 car\nADD: None",
+  "reference": null
+ },
+ "v485_f00000__relation": {
+  "student": "The car is to the right of the other car and farther from the camera than the other car.",
+  "teacher": "The car is to the left of the other car and closer to the camera than the other car.",
+  "reference": "The car is in line with the other car and closer to the camera than the other car."
+ },
+ "v486_f00000__scene": {
+  "student": "SCENE: Nighttime city street intersection with green traffic lights and illuminated buildings.\nKEEP: T1 car\nADD: None",
+  "teacher": "SCENE: Nighttime city street intersection with green traffic lights and illuminated signs.\nKEEP: T1 car\nADD: None",
+  "reference": null
+ },
+ "v486_f00000__relation": {
+  "student": "The car is to the left of the other car and closer to the camera than the other car.",
+  "teacher": "The car is to the left of the other car and closer to the camera than the other car.",
+  "reference": "The car is to the left of the other car and about as far from the camera as the other car."
+ },
+ "v487_f00000__scene": {
+  "student": "SCENE: Nighttime city street with cars stopped at a red light.\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car\nADD: None",
+  "teacher": "SCENE: Nighttime city street intersection with cars parked and moving, illuminated by streetlights.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car\n\nADD: None",
+  "reference": null
+ },
+ "v487_f00000__relation": {
+  "student": "The car is to the right of the other car and farther from the camera than the other car.",
+  "teacher": "The car is to the right of the other car and farther from the camera than the other car.",
+  "reference": "The car is to the right of the other car and closer to the camera than the other car."
+ },
+ "v488_f00000__scene": {
+  "student": "SCENE: Nighttime city street with moderate traffic, illuminated by streetlights and vehicle headlights.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car\n\nADD: None",
+  "teacher": "SCENE: Nighttime city street with parked cars and a moon in the sky.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car\n\nADD: None",
+  "reference": null
+ },
+ "v488_f00000__relation": {
+  "student": "The car is to the right of the other car and farther from the camera than the other car.",
+  "teacher": "The car is to the right of the other car and farther from the camera than the other car.",
+  "reference": "The car is to the right of the other car and closer to the camera than the other car."
+ },
+ "v489_f00000__scene": {
+  "student": "SCENE: Nighttime driving on a multi-lane highway with illuminated signs and streetlights.\nKEEP: None\nADD: None",
+  "teacher": "SCENE: Nighttime driving on a multi-lane highway with illuminated streetlights and clear road markings.\nKEEP: None\nADD: None",
+  "reference": null
+ },
+ "v489_f00000__relation": {
+  "student": "The car is to the right of the other car and farther from the camera than the other car.",
+  "teacher": "The car is to the right of the other car and farther from the camera than the other car.",
+  "reference": "The car is to the right of the other car and about as far from the camera as the other car."
+ },
+ "v490_f00000__scene": {
+  "student": "SCENE: Nighttime city street with moderate traffic, illuminated by streetlights and vehicle headlights.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car\n\nADD: None",
+  "teacher": "SCENE: Nighttime city street with moderate traffic, illuminated by streetlights and vehicle headlights.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car\n\nADD: None",
+  "reference": null
+ },
+ "v490_f00000__relation": {
+  "student": "The car is to the right of the other car and farther from the camera than the other car.",
+  "teacher": "The car is to the right of the other car and farther from the camera than the other car.",
+  "reference": "The car is to the right of the other car and about as far from the camera as the other car."
+ },
+ "v491_f00000__scene": {
+  "student": "SCENE: A clear day with blue skies, moderate traffic on a multi-lane road with a bridge overhead.\nKEEP: T1 car, T2 car, T3 car, T4 truck, T5 car\nADD: None",
+  "teacher": "SCENE: A clear day with blue skies, moderate traffic on a multi-lane road with buildings and trees in the background.\nKEEP: T1 car, T2 car, T3 car, T4 truck, T5 car\nADD: None",
+  "reference": null
+ },
+ "v491_f00000__relation": {
+  "student": "The car is to the right of the bicycle and farther from the camera than the bicycle.",
+  "teacher": "The car is in line with the bicycle and closer to the camera than the bicycle.",
+  "reference": "The car is to the right of the bicycle and closer to the camera than the bicycle."
+ },
+ "v492_f00000__scene": {
+  "student": "SCENE: A busy city street with multiple cars and trucks parked along the sides, under a clear sky with some clouds.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 truck, T8 truck, T9 car, T10 car, T11 car, T12 car, T13 car, T14 car, T15 truck\n\nADD: None",
+  "teacher": "SCENE: A busy city street with multiple cars and trucks parked along the sides, under a clear sky with some sunlight.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 truck, T8 truck, T9 car, T10 car, T11 car, T12 car, T13 car, T14 car, T15 truck\n\nADD: None",
+  "reference": null
+ },
+ "v492_f00000__relation": {
+  "student": "The car is to the right of the other car and farther from the camera than the other car.",
+  "teacher": "The car is to the left of the other car and closer to the camera than the other car.",
+  "reference": "The car is to the left of the other car and about as far from the camera as the other car."
+ },
+ "v493_f00000__scene": {
+  "student": "SCENE: A busy street intersection with multiple cars and houses under a clear blue sky.\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car, T10 car, T11 car, T12 car, T13 car, T14 car, T15 car\nADD: None",
+  "teacher": "SCENE: A busy street intersection with multiple cars stopped at a red light under a clear blue sky.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car, T10 car, T11 car, T12 car, T13 car, T14 car, T15 car\n\nADD: None",
+  "reference": null
+ },
+ "v493_f00000__relation": {
+  "student": "The car is to the right of the other car and farther from the camera than the other car.",
+  "teacher": "The car is to the right of the other car and farther from the camera than the other car.",
+  "reference": "The car is to the right of the other car and about as far from the camera as the other car."
+ },
+ "v494_f00000__scene": {
+  "student": "SCENE: A quiet residential street with cars parked along the side, trees lining the street, and clear weather.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 truck\n\nADD: None",
+  "teacher": "SCENE: A quiet suburban street with trees and houses, clear weather, and good lighting.\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 truck\nADD: None",
+  "reference": null
+ },
+ "v494_f00000__relation": {
+  "student": "The car is to the right of the truck and farther from the camera than the truck.",
+  "teacher": "The car is to the right of the truck and farther from the camera than the truck.",
+  "reference": "The car is to the right of the truck and closer to the camera than the truck."
+ },
+ "v495_f00000__scene": {
+  "student": "SCENE: A busy city street with multiple cars and a truck, under a cloudy sky with some sunlight.\n\nKEEP: T1 car, T2 car, T3 car, T4 truck\n\nADD: None",
+  "teacher": "SCENE: A city street with a concrete wall, graffiti, and a bridge in the background. The sky is partly cloudy.\nKEEP: T1 car, T2 car, T3 car, T4 truck\nADD: None",
+  "reference": null
+ },
+ "v495_f00000__relation": {
+  "student": "The truck is to the left of and closer to the camera than the car.",
+  "teacher": "The truck is to the left of and farther from the camera than the car.",
+  "reference": "The truck is to the right of the car and closer to the camera than the car."
+ },
+ "v496_f00000__scene": {
+  "student": "SCENE: Nighttime city street with green traffic lights, wet road surface, and buildings lining the street.\nKEEP: T1 truck, T2 car, T3 car, T4 truck\nADD: None",
+  "teacher": "SCENE: Nighttime city street with green traffic light, wet windshield, and parked vehicles.\nKEEP: T1 truck, T2 car, T3 car, T4 truck\nADD: None",
+  "reference": null
+ },
+ "v496_f00000__relation": {
+  "student": "The truck is to the left of and farther from the car.",
+  "teacher": "The truck is to the left of the car and farther from the camera than the car.",
+  "reference": "The truck is to the left of the car and about as far from the camera as the car."
+ },
+ "v497_f00000__scene": {
+  "student": "SCENE: Nighttime city street with green traffic lights, wet road surface, and buildings in the background.\nKEEP: T1 car\nADD: None",
+  "teacher": "SCENE: Nighttime city street with raindrops on the windshield, green traffic light, and parked cars.\nKEEP: T1 car\nADD: None",
+  "reference": null
+ },
+ "v497_f00000__relation": {
+  "student": "The car is to the right of the other car and farther from the camera than the other car.",
+  "teacher": "The car is to the right of the other car and farther from the camera than the other car.",
+  "reference": "The car is to the right of the other car and about as far from the camera as the other car."
+ },
+ "v498_f00000__scene": {
+  "student": "SCENE: Nighttime city street with moderate traffic, wet road surface, and streetlights illuminating the scene.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car\n\nADD: None",
+  "teacher": "SCENE: Nighttime city street with moderate traffic, wet conditions, and artificial lighting.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car\n\nADD: None",
+  "reference": null
+ },
+ "v498_f00000__relation": {
+  "student": "The car is to the left of the other car and closer to the camera than the other car.",
+  "teacher": "The car is to the left of and closer to the camera than the other car.",
+  "reference": "The car is to the left of the other car and closer to the camera than the other car."
+ },
+ "v499_f00000__scene": {
+  "student": "SCENE: A sunny day with clear blue skies, moderate traffic on a two-lane road with buildings lining both sides.\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 truck, T9 car, T10 truck, T11 car, T12 car\nADD: None",
+  "teacher": "SCENE: A busy street with various vehicles parked and moving, under a clear blue sky.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 truck, T9 car, T10 truck, T11 car, T12 car\n\nADD: None",
+  "reference": null
+ },
+ "v499_f00000__relation": {
+  "student": "The car is to the right of the truck and farther from the camera than the truck.",
+  "teacher": "The car is to the right of the truck and farther from the camera than the truck.",
+  "reference": "The car is to the right of the truck and closer to the camera than the truck."
+ },
+ "v500_f00000__scene": {
+  "student": "SCENE: A busy urban street with an elevated train track overhead, cars parked along the side, and pedestrians walking.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car, T10 truck\n\nADD: None",
+  "teacher": "SCENE: A busy city street with an overpass, cars, pedestrians, and a truck under the bridge.\n\nKEEP: T1 car, T2 car, T3 car, T4 car, T5 car, T6 car, T7 car, T8 car, T9 car, T10 truck\n\nADD: None",
+  "reference": null
+ },
+ "v500_f00000__relation": {
+  "student": "The car is to the right of the other car and farther from the camera than the other car.",
+  "teacher": "The car is to the right of the other car and farther from the camera than the other car.",
+  "reference": "The car is to the right of the other car and closer to the camera than the other car."
+ }
+}
