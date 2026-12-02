@@ -1,0 +1,16 @@
+{
+ "teacher_id": "Qwen/Qwen2-VL-7B-Instruct",
+ "quant": "4bit",
+ "params": 8291375616,
+ "bf16_size_gb": 16.582751232,
+ "loaded_size_gb": 7.964250448,
+ "hidden_size": 3584,
+ "num_layers": 28,
+ "layer": 21,
+ "layer_frac": 0.75,
+ "topk": 20,
+ "img_size": [
+  644,
+  364
+ ]
+}
